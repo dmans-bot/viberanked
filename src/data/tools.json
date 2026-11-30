@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,24 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-11-30",
+      "tag": "Voice",
+      "title": "ByteDance Seed launches Seed Audio 1.5, its audio creation model for professional production: generate dialogue, sound effects, ambience and music from text, up to six reference audio clips and a reference video in one pass, dub videos into 30+ languages, split audio into separate tracks (by speaker or sound type) on request, and generate up to six minutes per run (up from two) with timestamp control over every element. It's live on Dreamina, alongside the SeedTTS 3.0 text-to-speech model",
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Coding agent",
+      "title": "AWS deepens the AWS Quick + Kiro integration (preview): plan in the Quick desktop app, and Quick turns your research into a task brief and starts Kiro coding sessions on your computer, lets you run and steer several at once, and drafts answers to Kiro's questions (Kiro still asks before actions its permissions don't allow). A shared license extends Kiro credit pooling to Quick: each $20/month Kiro seat adds 500 monthly credits to a pool per AWS account and Region. US East (N. Virginia) and Europe (Frankfurt); admins request preview access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+    },
+    {
+      "date": "2026-11-27",
+      "tag": "App builder",
+      "title": "Replit Agent can now use Agent Browser to navigate and interact with websites during a task: explore an existing product to inform your next build, find products that meet your requirements, or extract web data for analysis. Gemini 4 Carbon joins the model selector, a new Overview gathers what needs your input across chats and projects, and Core plan technical support moves to AI-powered troubleshooting (direct engineer access on Pro and Enterprise)",
+      "url": "https://docs.replit.com/updates/2026/11/27/changelog"
+    },
     {
       "date": "2026-11-26",
       "tag": "Open model",

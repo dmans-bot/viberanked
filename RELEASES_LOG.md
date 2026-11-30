@@ -663,3 +663,22 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No shutdowns, renames or plan-price changes among listed tools. Upcoming: Claude Sonnet 4.5 retires Nov 30 and GPT-5/o3 on Dec 11 (per Pydantic's deprecation notice; no listing names those models); Gemini 4 Argon API price rises Dec 1; Flow retires Veo 3.1 Fast/Quality Dec 5 (already handled).
+
+## 2026-11-30 (daily release scan, covering Nov 27–30)
+
+### Releases feed
+- **Added:** Seed Audio 1.5 (2026-11-30): ByteDance Seed's audio creation model; generates dialogue, SFX, ambience and music from text + up to 6 reference audio clips + a reference video, 30+ language video dubbing, on-request multi-track separation, up to 6 minutes per generation with timestamp control; live on Dreamina with SeedTTS 3.0. Official: [ByteDance Seed blog](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production).
+- **Added:** AWS Quick + Kiro integration and shared license, preview (2026-11-30): Quick starts and steers multiple Kiro sessions on your computer from a task brief; each $20/mo Kiro seat adds 500 credits to a pool shared with Quick; us-east-1 and eu-central-1. Official: [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/).
+- **Added:** Replit Agent Browser + Gemini 4 Carbon in model selector (2026-11-27): Agent can browse/interact with websites during a task; new Overview; Core technical support moves to AI troubleshooting (engineers on Pro/Enterprise). Official: [Replit changelog](https://docs.replit.com/updates/2026/11/27/changelog).
+
+### Ranking slots
+- No new ranking tools; video category still full (6 tools). Seed Audio 1.5 is a Dreamina/ByteDance model, not a standalone builder product; Kiro integration is an enterprise preview.
+
+### Listing fixes
+- None needed. Replit's Core support change isn't a price change (Core $20/mo, Pro $100/mo unchanged per the changelog). Gemini 4 Carbon intro API pricing ($2/$10) ends today; standard $4/$20 from Dec 1 (Gemini API listing has no per-model prices).
+
+### Scanned but not added
+- Cursor cloud agents multiplayer via Slack/Teams/Jira/Linear/GitHub (feature confirmed in Cursor docs, but the Nov 27–28 date is only in third-party coverage; Cursor changelog/release notes don't show it yet); Cursor Projects multiplayer (Nov 10, already in feed); Skills over MCP / Tasks / Elicitation GA (Nov 24, already in feed); Kimi Code (recycled Jan 2026 news); Vidu Q4 Preview (launched Oct 7); Wan 3.0 (Aug 24); NVIDIA Nemotron-Labs-Image-30B-A3B (non-commercial research weights); Liquid d1.3-ultra (decision model, niche); Moeru Verre-26B-A3B preview (community fine-tune); LlamaIndex OCRia-nano-1 (niche OCR); LingSante-3.1 (medical, research-only); Antigravity CLI 1.5.19/1.5.20, Qwen Code v0.29.0/0.29.1, Copilot CLI 1.0.118 previews, Devin Nov 27 notes, Lovable Nov 27 changelog (incremental); Viddo MCP server, Semrush API (minor).
+
+### Shutdown / rename watch
+- No shutdowns, renames or plan-price changes among listed tools. Upcoming: Gemini 4 Carbon API price doubles Dec 1; Flow retires Veo 3.1 Fast/Quality Dec 5; GPT-5/o3 retire Dec 11.
