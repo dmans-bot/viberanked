@@ -344,3 +344,11 @@ Daily automated health check of viberanked.com. Newest entries at the bottom.
 - POST /api/subscribe with invalid email: 400 (as expected)
 - Latest Vercel production deploy (from 9b83233): Ready (GitHub deployment status success)
 - Local main in sync with origin/main; no fixes needed.
+
+## 2026-11-30 15:28 UTC — Issues found
+- Home, /robots.txt, /llms.txt, /sitemap-index.xml: 200
+- All 127 URLs in sitemap-0.xml: 200
+- 268 outbound URLs: 256× 200, 9× 403 (bot-blocking); https://hy.tencent.ai/research/hy4-flash and https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/ return 567 from TencentEdgeOne (blocked from this checker; pages are live in public sources, treated like a 403 bot-block). ElevenLabs affiliate link ...ht68ybbyb6hj returns 200 on GET. FAILURES: 504 https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live.
+- POST /api/subscribe with invalid email: 400 (as expected)
+- Latest Vercel production deploy (from 15f5c40): Ready (GitHub deployment status success)
+- Local main in sync with origin/main; see failures above.
