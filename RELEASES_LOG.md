@@ -682,3 +682,26 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No shutdowns, renames or plan-price changes among listed tools. Upcoming: Gemini 4 Carbon API price doubles Dec 1; Flow retires Veo 3.1 Fast/Quality Dec 5; GPT-5/o3 retire Dec 11.
+
+## 2026-12-01 (daily release scan, covering Nov 30–Dec 1)
+
+### Releases feed
+- **Added:** Step 5 (2026-12-01): StepFun's flagship agentic model, GA via API; text/image/video in, 1M context, 64K output, five reasoning-effort levels, $1.00/$2.70 per MTok ($0.10 cached), weights not released. HungerG (stealth model on Qoder/OpenCode) was an early Step 5. Official: [StepFun docs](https://platform.stepfun.ai/docs/en/guides/models/step-5), [pricing](https://platform.stepfun.ai/docs/en/guides/pricing/details).
+- **Added:** Cursor is now Grok Build (2026-11-30): Cursor app becomes the Grok Build desktop app (rewritten Agents Window, open beta); Grok Build TUI gets Cursor's harness + third-party models; @Cursor → @Build from Dec 7. Official: [Grok news](https://grok.com/news/cursor-is-now-grok-build).
+- **Added:** Codex Cloud browser + desktop (2026-11-30): Codex builds/tests features and reproduces bugs in a cloud browser/desktop, private preview links, SSH; Plus/Pro/Business. Official: [@OpenAIDevs](https://x.com/OpenAIDevs/status/2127535412822659537), [Cloud environments docs](https://learn.chatgpt.com/docs/environments/cloud-environments.md).
+- **Added:** New AWS Amplify (2026-11-30): hosting + serverless Postgres + auth + Data API in one service, agent-first deploys; Basic $0, flat-rate from $20/mo. Official: [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/), [AWS News Blog](https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/).
+- **Added:** Shared Kiro Crew (2026-11-30): team-shared agent crew with shared memory/skills/schedules, own identity and budget; Kiro memory sync GA. Official: [About Amazon](https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise).
+- **Added:** Bolt Forge research preview ended (2026-11-30): Forge removed from Pro (Standard/Max remain), kept for existing $9 Lite subscribers; Lite closed to new subscribers. Official: [Bolt release notes](https://support.bolt.new/release-notes).
+
+### Ranking slots
+- No new ranking tools; video category still full (6 tools). Amplify is a re-launch of an existing AWS service (Deployment category stays as is); Step 5 is a model, not a builder product.
+
+### Listing fixes
+- **Rename:** Cursor → "Grok Build (formerly Cursor)" (same pattern as Devin Desktop/Windsurf). Slug `cursor` kept so URLs/comparisons don't break; url → https://grok.com/build; verifiedSource → https://grok.com/pricing (cursor.com/pricing now 308-redirects there); description updated; coding-category intro and the two guide quotes in src/lib/guides.js updated to match. Pricing (Free; Plus $8; Premium $30; Super $100; Ultra $200; Teams from $30/seat) re-verified on grok.com/pricing and Grok Help — unchanged.
+- Bolt.new listing (Free; Pro $25/mo) unaffected by the Forge change. Codex listing unaffected.
+
+### Scanned but not added
+- Mistral Clipstral multimodal embedding (1.24B open weights, niche), Ai2 Olmicro (small research models), T-Tech T-Decision-1, YandexGPT 3 Lite (regional), NVIDIA Nemotron 4 Super / Nemotron 3.5 Decision (announced, ship early 2027 / mid-Dec), Pervaziv Cortex Code 2.5 (small vendor), Copilot for JetBrains automation update (incremental), Antigravity v2.37.0 quota warning (minor), Hy3D 3.6 (3D niche), Anthropic lattice-crypto papers (research), Claude install-as-app (already added Nov 24), Gemini 4 Neon in Copilot (Nov 18, already covered), Project C2 (limited preview), Claude Opus 5.6 (still unreleased).
+
+### Shutdown / rename watch
+- Cursor renamed to Grok Build (handled). HungerG retired Nov 30 (became Step 5). Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11.

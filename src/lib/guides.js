@@ -22,7 +22,7 @@ const REQUESTED_GUIDES = [
     picks: ['claude-code'],
     quotes: [
       'Pick Claude Code for large refactors and long-running terminal tasks',
-      'The best AI coding tool for most builders in 2026 is Cursor',
+      'The best AI coding tool for most builders in 2026 is Grok Build (formerly Cursor)',
     ],
   },
   {
@@ -33,7 +33,7 @@ const REQUESTED_GUIDES = [
     picks: ['github-copilot'],
     quotes: [
       'Pick Claude Code for large refactors and long-running terminal tasks, OpenAI Codex if you already pay for ChatGPT and want to hand tasks off to the cloud, and GitHub Copilot if your team lives in GitHub.',
-      'The best AI coding tool for most builders in 2026 is Cursor',
+      'The best AI coding tool for most builders in 2026 is Grok Build (formerly Cursor)',
     ],
   },
   {
