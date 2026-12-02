@@ -705,3 +705,29 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - Cursor renamed to Grok Build (handled). HungerG retired Nov 30 (became Step 5). Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11.
+
+## 2026-12-02 (daily release scan, covering Dec 1–2)
+
+### Releases feed
+- **Added:** Amazon Ergo (2026-12-01): open-weights agentic/coding model, 1.1T MoE (55B active), 1M context, 128K output; Bedrock $1/$3 per MTok ($0.03 cached), 400+ tok/s on Trainium3; free Amazon Ergo Open-Weights License (commercial OK); Preview in Kiro (1.2x credits). Official: [About Amazon](https://www.aboutamazon.com/amazon-ergo), [AWS News Blog](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/), [Kiro changelog](https://kiro.dev/changelog/).
+- **Added:** GLM-5.4 API open (2026-12-01, 9:09 PM Arizona time): now on the Z.ai API Platform and partners (incl. Vercel AI Gateway), same price as GLM-5.3 ($1.40/$4.40, $0.26 cached); weights still not released. Official: [@Zai_org](https://x.com/Zai_org/status/2127978422441767192), [Z.ai docs](https://docs.z.ai/guides/llm/glm-5.4), [pricing](https://docs.z.ai/guides/overview/pricing).
+- **Added:** Claude Managed Agents for Amazon Bedrock, preview (2026-12-01): AWS-operated, IAM/CloudTrail/CloudWatch, 14 Regions, no extra charge beyond model + AWS resources. Official: [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/), [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview).
+- **Added:** OpenAI GPT-6.2 Cyber (2026-12-01): early access for eligible customers via API, Codex and Bedrock; GPT-6 Cyber/Sol/Luna on Bedrock via Daybreak; up to $25M AWS credits. Official: [OpenAI](https://openai.com/index/openai-aws-reinvent-2026/), [@OpenAI](https://x.com/OpenAI/status/2127923202923860274).
+- **Added:** Qoder 0.6.1 QBot + Forge (2026-12-01): always-on cloud AI team, staged multi-agent Forge (beta), Cursor import. Official: [Qoder changelog](http://changelog.qoder.com/app).
+- **Added:** Kiro reviewer preview (2026-12-01): pre-PR code review in Kiro IDE/CLI + GitHub Action; paid plans, Sonnet 5.5, 10 reviews/day. Official: [Kiro changelog](https://kiro.dev/changelog/).
+- **Added:** Netlify visual edits on previews → Agent Runners (2026-12-01). Official: [Netlify changelog](https://www.netlify.com/changelog/).
+- **Added:** Vercel CI for public GitHub repos + Security Review Deep Scans (2026-12-01). Official: [Vercel changelog](https://vercel.com/changelog).
+- **Added:** Gemini API 2.5 Pro/Flash retired with auto-routing to 3.8 Flash / 3.5 Flash-Lite; Gemini 4 Carbon/Argon now $4/$20 standard (2026-12-01). Official: [Gemini API release notes](https://aistudio.google.com/docs/changelog).
+- **Added:** Runway Unlimited → Max migration (from 2026-12-01): Max $95/mo, 9,500 credits, 3 free renewals, annual refunds. Official: [Runway Help](https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max).
+
+### Ranking slots
+- No new ranking tools; video category still full (6 tools). Ergo and GLM-5.4 are models (covered by Bedrock/OpenRouter-style API listings, not builder products); Qoder and Kiro are notable but not added this run (coding category has 9 entries; no clear gap).
+
+### Listing fixes
+- None needed. Runway listing (Free 125 one-time credits; Standard $15/mo, $12 billed annually) re-verified on runway.com/pricing — the Unlimited→Max change only affects legacy Unlimited subscribers. Google Gemini API listing has no per-model prices, so the 2.5 retirement/Carbon pricing needs no change. Netlify, Vercel, Claude Code pricing notes unchanged (third-party tracker also shows Claude Code Pro $20/$17 annual, Max $100, Ultra $200, matching our listing).
+
+### Scanned but not added
+- Meta Muse Code + Muse Spark 1.2 (third-party "today" coverage on Dec 2, but Meta's official blog dates the launch Aug 5, 2026 — stale); GPT-6.1 Terra (Oct 26, already in feed; recycled coverage); Claude for Apple Watch (Dec 1, consumer); ByteDance TRAE Bao 2.0 (China-region gray rollout); Amazon Bedrock Gateway + smart routing and AWS Greenlight (gated/limited preview, enterprise); n8n self-healing workflows (preview), Lovable Kustom payments/Cal.com per-user connections (minor); Vercel GLM 5.4/Ergo on AI Gateway (covered by the model entries); GitHub org model-targeting rules deprecation (enterprise admin); Copilot CLI 1.0.118 (incremental); CellGemma (biology), DR Tulu 2, T-Decision-1, InfiX-V1, IBM Granite Docling V2, Qwen-Audio-3.1-Live, Liquid d1.3-ultra on OpenRouter Decisions API (research/niche); ChatGPT event/movie search and gift cards (consumer); Seed Audio 1.5 on Pika (already added Nov 30); Google DeepMind MultiVerse benchmark (research). re:Invent Data & AI keynote is today at 9:30 AM Arizona time, after this scan — tomorrow's run should check it.
+
+### Shutdown / rename watch
+- No shutdowns, renames or listed-plan price changes among listed tools. Gemini 2.5 Pro/Flash retired on the Gemini API (auto-routed); Claude Sonnet 4.5 retired on the Claude API Nov 30; Runway Unlimited plan retiring (legacy only). Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5 (already handled); @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11.

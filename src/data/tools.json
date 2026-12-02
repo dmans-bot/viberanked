@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,66 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-01",
+      "tag": "Open model",
+      "title": "Amazon releases Ergo, an open-weights agentic reasoning model for software engineering and agent work: 1.1T-parameter MoE (55B active), 1M-token context, 128K max output; on Amazon Bedrock at $1/$3 per MTok ($0.03 cached input) and 400+ output tokens/s on Trainium3, with zero data retention. Weights on Hugging Face under the free Amazon Ergo Open-Weights License (commercial use allowed); works with Claude Code, Codex, OpenCode and Kiro (Preview in Kiro for paid plans, 1.2x credit multiplier)",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "LLM",
+      "title": "Z.ai opens the GLM-5.4 API: its Loop Transformer flagship (previously only in the GLM Coding Plan, ZCode and Z.ai Chat) is now on the Z.ai API Platform and partner platforms (including Vercel AI Gateway) as glm-5.4, with video/image/text/file input, 1M context and 128K max output, at the same price as GLM-5.3 ($1.40/$4.40 per MTok, $0.26 cached). Weights not released yet",
+      "url": "https://x.com/Zai_org/status/2127978422441767192"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Agents",
+      "title": "Claude Managed Agents comes to Amazon Bedrock in preview: AWS operates Anthropic's managed agent harness so long-running Claude agents plan, write and run code and call tools with data kept in AWS, access governed by IAM and activity audited in CloudTrail/CloudWatch. 14 AWS Regions; no extra charge beyond the Claude models and AWS resources used",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Frontier model",
+      "title": "OpenAI announces GPT-6.2 Cyber, its new cybersecurity model with stronger cyber-task performance and more efficient token use: early access for eligible customers through the OpenAI API, Codex and Amazon Bedrock. GPT-6 Cyber (Daybreak Red) and GPT-6 Sol/Luna (Daybreak Blue) are now on Bedrock, with up to $25M in OpenAI-funded AWS credits for essential-services customers",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Coding agent",
+      "title": "Qoder 0.6.1 adds QBot, an always-on AI team that works on its own cloud computer, follows up proactively or delegates to a local device you authorize, and reports back in the same chat; plus Forge (beta) staged development with a model per stage and agents for dev, testing and code review, a unified coding/general workspace, and import of chats, scheduled tasks, Skills, plugins and MCP connectors from Cursor",
+      "url": "http://changelog.qoder.com/app"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Coding agent",
+      "title": "Kiro reviewer enters preview in Kiro IDE and CLI (/review): Kiro reviews your branch before you open a PR and you choose Fix, Accept or Respond per finding, with a Fix-until-clean mode, REVIEW.md/REVIEW_RULES.yaml customization and a GitHub Action. Paid plans only, uses Kiro credits, Claude Sonnet 5.5 during preview, up to 10 new reviews per user per day",
+      "url": "https://kiro.dev/changelog/"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Deployment",
+      "title": "Netlify lets you visually edit previews in the dashboard: move elements, draw on the page or leave notes where a change is needed, then send the edits and Agent Runners turns them into code (the edits are the prompt). Every edit produces a new preview, so nothing changes on your live app until you publish",
+      "url": "https://www.netlify.com/changelog/"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Deployment",
+      "title": "Vercel CI now supports public GitHub repositories (tag Turborepo tasks to run on each push; maintainers approve fork PRs from the dashboard), and Vercel Security Review adds on-demand Deep Scans of a repo's full default branch so code that predates push reviews gets reviewed too",
+      "url": "https://vercel.com/changelog"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "LLM",
+      "title": "Gemini API retires Gemini 2.5 Pro and 2.5 Flash with automatic routing: requests to gemini-2.5-pro now go to gemini-3.8-flash and gemini-2.5-flash to gemini-3.5-flash-lite, billed at the replacement rates (2.5 Flash-Lite stays). Gemini 4 Carbon and Argon introductory pricing has ended; standard rates are now $4/$20 per MTok ($0.20 cached)",
+      "url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Video",
+      "title": "Runway starts moving every Unlimited subscriber to the Max plan in stages from December 1: Max ($95/mo, 9,500 credits with one month of rollover, no Explore Mode) replaces Unlimited, with the next three renewals free and annual Unlimited plans refunded pro rata. Free, Standard ($15/mo) and Pro ($35/mo) are unchanged",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+    },
     {
       "date": "2026-12-01",
       "tag": "LLM",
