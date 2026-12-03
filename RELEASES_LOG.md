@@ -731,3 +731,25 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No shutdowns, renames or listed-plan price changes among listed tools. Gemini 2.5 Pro/Flash retired on the Gemini API (auto-routed); Claude Sonnet 4.5 retired on the Claude API Nov 30; Runway Unlimited plan retiring (legacy only). Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5 (already handled); @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11.
+
+## 2026-12-03 (daily release scan, covering Dec 2–3)
+
+### Releases feed
+- **Added:** OpenAI keeps models in Grok Build (2026-12-02): new SpaceX agreement reverses the planned Cursor cutoff; Astra access to expand to more developers/businesses. Official: [OpenAI (Dec 2 update)](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/).
+- **Added:** Gemini 4 Live + Gemini 4 Live Translate (2026-12-02): 3x+ faster first audio vs 3.8 Live, optional high thinking, 2,000+ voices, custom voice replication, proactive video; Live Translate 70+ languages; preview in AI Studio / Live API / Antigravity; gemini-4-live $0.75/$4.50 per MTok text ($3/$12 audio), free tier. Official: [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing).
+- **Added:** Fish Audio S3 Pro (2026-12-02): flagship TTS for voice agents, ~40 ms median TTFA, 68 languages, $15/M UTF-8 bytes, free s3-pro-free. Official: [Fish Audio blog](https://fish.audio/blog/fish-audio-s3-pro/), [docs](https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro).
+- **Added:** Recursive Flint 1.1 (2026-12-02): open-weight 39.8B/2.5B-active coding-agent MoE, 262K context, 76.6% SWE-bench Verified, free on Vercel AI Gateway. Official: [Hugging Face](https://huggingface.co/RecursiveSI/flint-v1.1), [Vercel changelog](https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free).
+- **Added:** AWS agent-ready data (2026-12-02): Aurora PostgreSQL database branching (preview), Athena powered by DuckDB (preview), AWS Context GA (free context graphs; works with Claude Code/Kiro/AgentCore). Official: [AWS News Blog](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/).
+- **Added:** Mistral output marking + detection (2026-12-02): watermarking + C2PA metadata, default-on in Vibe, opt-in in Studio/API, detection API. Official: [Mistral news](https://mistral.ai/news/content-authenticity/).
+
+### Ranking slots
+- No new ranking tools; video category still full (6 tools). Fish Audio is a possible future voice-category candidate (voice has 7) but not added without full plan/pricing verification. Gemini 4 Live sits under the listed Google Gemini API.
+
+### Listing fixes
+- None needed. Grok Build listing (Premium+ for third-party models at API list price) stays accurate after the OpenAI deal; pricing unchanged.
+
+### Scanned but not added
+- Claude on premises via AWS AI Factories (Dec 2, enterprise/data-center); Devin in AWS Transform (Dec 2, enterprise legacy modernization); MolmoWeb 2 (Ai2 open web-agent research models); ChatGPT dots to Plus worldwide + Salesforce plugin (consumer/enterprise); AWS Ops Agent code-change risk analysis GA, AWS Assurance (enterprise ops/compliance); Fish Audio Transcribe 2, Qwen-Audio-3.1-Live, Granite Docling V2, TabPFN-4 (niche/already scanned); Mistral Crashtral (physics model, niche); Cloudflare acquires Varlock (acquisition); SiteGround MCP (small host feature); GitHub Copilot per-model token billing API (admin); Claude Code 2.1.335 / Codex 0.175.0 alpha (incremental); Lovable November recap (already-covered features); Kling × Dolby Vision partnership (Dec 1, no new model); Claude Ship (Nov 23) and MAGI-2 (Nov 24) already in feed. Supabase Launch Week 16 runs Dec 7–11 — check then.
+
+### Shutdown / rename watch
+- No shutdowns, renames or listed-plan price changes among listed tools. OpenAI→Grok Build cutoff cancelled. Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11; Fish Audio Transcribe 1 retires Dec 31.

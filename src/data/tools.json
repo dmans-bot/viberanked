@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,42 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-02",
+      "tag": "Coding agent",
+      "title": "OpenAI reverses its planned Cursor cutoff: a new agreement with SpaceX keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses, with stronger protections around how the models and their outputs are used",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Voice",
+      "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate: over 3x faster time to first audio than Gemini 3.8 Live, optional high thinking level, 2,000+ preset voices, custom voice replication (Tier 3) and proactive video; Live Translate covers 70+ languages. In preview in Google AI Studio, the Gemini Live API and Antigravity; gemini-4-live paid tier $0.75/$4.50 per MTok text ($3/$12 audio), free tier available",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Voice",
+      "title": "Fish Audio launches S3 Pro, its new flagship text-to-speech model for voice agents: #1 on Artificial Analysis Pronunciation Robustness, about 40 ms median time to first audio, 68 languages, natural-language directions and multi-speaker dialogue. API model s3-pro at $15 per million UTF-8 bytes (same as S2.1 Pro); s3-pro-free serves the same model at no cost under fair-use limits",
+      "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Open model",
+      "title": "Recursive releases Flint 1.1, an updated open-weight MoE coding-agent model (39.8B total, ~2.5B active, 262K context): 76.6% SWE-bench Verified, 64.5% Terminal-Bench 2.1, far fewer tool-call errors across Claude Code, Cline, Codex and other harnesses, and better 4-bit quantization robustness. Free on Vercel AI Gateway as recursive/flint-v1.1",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Dev infra",
+      "title": "AWS makes its data stack agent-ready at re:Invent: database branching for Aurora PostgreSQL (preview) gives developers and AI coding agents isolated copies of a production database; Amazon Athena powered by DuckDB (preview) runs queries up to 2x faster for up to 50% less; AWS Context (GA) is a shared business-context graph for agents, free to create and store, usable from Claude Code, Kiro and Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Dev tools",
+      "title": "Mistral adds AI output marking and detection across its products: imperceptible text watermarking plus signed C2PA metadata on supported files, on by default in Mistral Vibe and opt-in in Studio and the API, with a detection API and public check page",
+      "url": "https://mistral.ai/news/content-authenticity/"
+    },
     {
       "date": "2026-12-01",
       "tag": "Open model",
