@@ -753,3 +753,28 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No shutdowns, renames or listed-plan price changes among listed tools. OpenAI→Grok Build cutoff cancelled. Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11; Fish Audio Transcribe 1 retires Dec 31.
+
+## 2026-12-04 (daily release scan, covering Dec 3–4)
+
+### Releases feed
+- **Added:** MiniMax M4 (2026-12-03, 8:15 AM Arizona time): natively multimodal MoE, 2.74T total / 66B active, 1M context, MSA2 sparse attention + SSD-offloaded KV cache; API `MiniMax-M4` $0.80/$3.10 per MTok ($0.05 cached); on Vercel AI Gateway; open weights "within the next few weeks" (not released). Official: [MiniMax blog](https://www.minimax.io/blog/m4), [pricing](https://platform.minimax.io/docs/pricing/overview), [@MiniMax_AI](https://x.com/MiniMax_AI/status/2128508504067436763).
+- **Added:** Qwen4-35B-A3B (2026-12-03, 7:06 PM Arizona time): first open-weight Qwen4 model, Apache 2.0, multimodal MoE (35B total, ~3B active + n-gram embeddings), native 1M context, reasoning_effort levels, single-GPU when quantized. Official: [Hugging Face model card](https://huggingface.co/Qwen/Qwen4-35B-A3B), [@Alibaba_Qwen](https://x.com/Alibaba_Qwen/status/2128672205282435077), [HF blog](https://huggingface.co/blog/qwen4).
+- **Added:** FLUX 3.1 Image (2026-12-03): 1 MP in ~3 s up to 4K/16 MP, 10 references, masks, 32 bounding boxes, web grounding; $0.015 fast / $0.030 quality per 1 MP, 50% off Dec 3–17, 25% off Dec 17–31. Official: [BFL blog](https://bfl.ai/blog/flux-3-1), [release notes](https://docs.bfl.ai/release-notes).
+- **Added:** MAI Transcribe 2.5 (2026-12-03): 23% lower WER vs MAI Transcribe 2, better diarization, 10,000 keywords, 65 languages, $0.10/audio hour; Foundry, OpenRouter, Vercel. Official: [Microsoft AI](https://microsoft.ai/news/mai-transcribe-2-5/).
+- **Added:** Codex CLI 0.174.0 (2026-12-03, 7:05 PM Arizona time): Cloud chats from the terminal (`codex --cloud`), Agent Command Center, /diff side panel, gateway setup. Official: [GitHub release](https://github.com/openai/codex/releases/tag/rust-v0.174.0).
+- **Added:** Ideogram CLI (2026-12-03, 11:44 AM Arizona time): Apache-2.0 CLI for Claude Code/Codex/Cursor covering all Ideogram API endpoints + partner models; plan credits or pay-as-you-go API. Official: [Ideogram](https://ideogram.ai/features/cli/), [@ideogram_ai](https://x.com/ideogram_ai/status/2128564756680229170).
+- **Added:** Gemini API mid-conversation system instructions + tool changes (2026-12-03, public preview, Interactions API v1beta, all Gemini 4 models, no extra fee). Official: [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/).
+- **Added:** Salesforce SOV-Omni-1-Mini (2026-12-03): open-weight (Apache 2.0) speech understanding/reasoning model for voice agents on a Gemma 4 31B backbone. Official: [Hugging Face blog (Salesforce)](https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini).
+- **Added:** Claude Platform Terraform provider, beta (2026-12-03). Official: [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview).
+
+### Ranking slots
+- No new ranking tools; video category still full (6 tools). MiniMax M4 and Qwen4-35B-A3B are models (covered by API/OpenRouter-style listings), not builder products.
+
+### Listing fixes
+- None needed. Black Forest Labs FLUX listing (pay-per-image API, no subscription) still accurate with FLUX 3.1. Ideogram listing (Free 30 credits/week; Plus $20/mo, $15 annual) re-verified on docs.ideogram.ai — unchanged; the CLI is free to install.
+
+### Scanned but not added
+- Ai2 Molmo 3 (3D vision-language research), Google MedGemma 2 (health), NVIDIA Alpamayo 2 Edge for robotics, Mistral Crashtral (already skipped Dec 3), OpenEuroLLM Prelude 9B (base model only, no chat), LangSmith Engine Goals, Superlogical Rex terminal (small vendor), Claude Code 2.1.335/2.1.336 (incremental/enterprise admin), OpenAI API health alerts (minor), Vercel faster build init/CDN cache bypass (minor), Kimi Code "launch" articles (recycled Jan 2026 news; only canary CLI builds this week), DeepSeek risk policy / DeepInfer Ascend code (policy/infra), Meta Muse Charm (consumer device). Supabase Launch Week 16 is Dec 7–11 — check then.
+
+### Shutdown / rename watch
+- No shutdowns, renames or listed-plan price changes among listed tools. Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11; FLUX 3.1 launch discount steps down Dec 17.

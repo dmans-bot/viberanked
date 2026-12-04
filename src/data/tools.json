@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,60 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-03",
+      "tag": "LLM",
+      "title": "MiniMax launches MiniMax M4, its new flagship: a natively multimodal MoE with 2.74T total parameters, 66B active per token and a 1M-token context, built for coding, computer use and agentic work, with a new sparse attention (MSA2) that offloads most of the KV cache to SSD. API model MiniMax-M4 at $0.80 input / $3.10 output per MTok ($0.05 cached); also on Vercel AI Gateway. Open weights promised within weeks, not released yet",
+      "url": "https://www.minimax.io/blog/m4"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Open model",
+      "title": "Alibaba releases Qwen4-35B-A3B, the first open-weight Qwen4 model, under Apache 2.0: a natively multimodal MoE (35B total, ~3B active, plus n-gram embeddings) with text, image and video input, a native 1M-token context and adjustable reasoning effort. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next; quantized versions run on a single GPU, with day-0 llama.cpp, MLX, vLLM and SGLang support",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Image",
+      "title": "Black Forest Labs launches FLUX 3.1 Image: generation and editing from 1 MP in about 3 seconds up to 4K (16 MP), up to 10 reference images, painted masks, up to 32 bounding boxes and optional web grounding. API at $0.015 (fast) / $0.030 (quality) per 1 MP image, with 50% off through Dec 17 and 25% off Dec 17–31",
+      "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Voice",
+      "title": "Microsoft AI releases MAI Transcribe 2.5 speech-to-text: 23% lower word error rate than MAI Transcribe 2, much better speaker diarization, 10,000-term keyword biasing, 65 languages with auto-detection and an hour of audio in under 6 seconds, at $0.10 per audio hour. Available in Microsoft Foundry, OpenRouter and Vercel AI Gateway",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Coding agent",
+      "title": "OpenAI Codex CLI 0.174.0 brings Codex Cloud into the terminal: start or resume a Cloud chat with codex --cloud, browse local and Cloud tasks together in a dockable Agent Command Center, review /diff beside the chat, and set up Vertex AI or custom HTTPS gateways at sign-in",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Image",
+      "title": "Ideogram launches the Ideogram CLI (Apache-2.0, free to install): one ideogram command lets Claude Code, Codex, Cursor or any terminal agent generate and edit images, SVG vectors and video through every Ideogram API endpoint, plus partner models like GPT Image, Nano Banana, Kling and Seedance. Bills to your plan credits or pay-as-you-go API usage",
+      "url": "https://ideogram.ai/features/cli/"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "LLM",
+      "title": "Gemini API adds mid-conversation system instructions and tool changes (public preview, Interactions API v1beta): send a system_input step to update rules or add/remove function tools mid-session without invalidating the prompt cache. Works with all Gemini 4 models, no extra fee",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Voice",
+      "title": "Salesforce releases SOV-Omni-1-Mini, an open-weight (Apache 2.0) speech understanding and reasoning model for voice agents: a speech encoder on a Gemma 4 31B backbone that handles speech-to-action and speech-to-speech (with your own TTS), #1 among open-weight models on τ-Voice 2.0 and VoiceBench per Salesforce",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Dev tools",
+      "title": "Anthropic launches a Terraform provider (beta) for the Claude Platform: manage workspaces, service accounts, identity federation and Claude Managed Agents resources (agents, environments, vaults, skills) as code, from source anthropics/anthropic",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
     {
       "date": "2026-12-02",
       "tag": "Coding agent",
