@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -185,17 +185,6 @@
           "bestFor": "Gemini-powered apps with Firebase/Google Cloud",
           "pricingNote": "Free to use in AI Studio; paid Gemini API/Cloud usage for higher limits and deployment",
           "verifiedSource": "https://ai.google.dev/gemini-api/docs/pricing"
-        },
-        {
-          "rank": 7,
-          "slug": "create",
-          "name": "Anything (formerly Create)",
-          "url": "https://www.anything.com",
-          "description": "AI app builder that turns prompts into web and mobile apps with built-in backend, auth and payments.",
-          "pricing": "freemium",
-          "bestFor": "Prompt-to-app web and mobile MVPs",
-          "pricingNote": "Free plan; Pro from $19/mo",
-          "verifiedSource": "https://www.anything.com/pricing"
         }
       ]
     },
@@ -749,6 +738,18 @@
   ],
   "releases": [
     {
+      "date": "2026-12-06",
+      "tag": "App builder",
+      "title": "Anything (formerly Create) is shutting down its AI app builder: new signups are closed, the editor turns off December 11, hosted apps go offline January 4, and unexported projects are deleted March 4, 2027. Anything offers export or a one-click move to Replit at anything.com/migrate",
+      "url": "https://www.anything.com/docs/closure"
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "Design",
+      "title": "MagicPath launches Juice-1, a 27B 'design taste' model that turns a brief into a finished HTML page with its own generated images. Try it at tryjuice.ai, call it through a prepaid pay-as-you-go API, or plug it into Claude Code, Codex or other coding agents as an MCP server plus skill",
+      "url": "https://tryjuice.ai/platform/docs/quick-start"
+    },
+    {
       "date": "2026-12-03",
       "tag": "LLM",
       "title": "MiniMax launches MiniMax M4, its new flagship: a natively multimodal MoE with 2.74T total parameters, 66B active per token and a 1M-token context, built for coding, computer use and agentic work, with a new sparse attention (MSA2) that offloads most of the KV cache to SSD. API model MiniMax-M4 at $0.80 input / $3.10 output per MTok ($0.05 cached); also on Vercel AI Gateway. Open weights promised within weeks, not released yet",
@@ -801,6 +802,12 @@
       "tag": "Dev tools",
       "title": "Anthropic launches a Terraform provider (beta) for the Claude Platform: manage workspaces, service accounts, identity federation and Claude Managed Agents resources (agents, environments, vaults, skills) as code, from source anthropics/anthropic",
       "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Coding",
+      "title": "GitHub Copilot code review adds dependency vulnerability and license compliance scans (public preview): it flags risky packages a pull request adds or updates, using the GitHub Advisory Database, and licenses outside a built-in allowed set. Off by default; Copilot Pro, Pro+, Max, Business and Enterprise; uses extra AI credits",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
     },
     {
       "date": "2026-12-02",

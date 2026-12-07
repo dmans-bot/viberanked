@@ -778,3 +778,23 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No shutdowns, renames or listed-plan price changes among listed tools. Upcoming: Flow retires Veo 3.1 Fast/Quality Dec 5; @Cursor → @Build Dec 7; GPT-5/o3 retire Dec 11; FLUX 3.1 launch discount steps down Dec 17.
+
+## 2026-12-07 (daily release scan, covering Dec 5–7; quiet weekend)
+
+### Releases feed
+- **Added:** Anything shutdown (2026-12-06): signups closed; editor off Dec 11; hosting off Jan 4; unexported projects deleted Mar 4, 2027; export or move to Replit at anything.com/migrate. Official: [Anything docs — Anything is closing](https://www.anything.com/docs/closure) (reported by TechCrunch Dec 6).
+- **Added:** MagicPath Juice-1 (2026-12-04): 27B "design taste" model that turns a brief into a finished HTML page with generated images; app at tryjuice.ai, prepaid pay-as-you-go API, MCP server + skill for Claude Code/Codex. Official: [Juice docs quick start](https://tryjuice.ai/platform/docs/quick-start).
+- **Added:** Copilot code review dependency vulnerability + license compliance scans (2026-12-03, public preview, off by default, Pro/Pro+/Max/Business/Enterprise, extra AI credits). Official: [GitHub Changelog](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/).
+
+### Ranking slots
+- **Removed:** Anything (formerly Create), #7 in App Builders, because it is shutting down (editor off Dec 11). App Builders now has 6 tools. Added redirects /tool/create(/) → /category/app-builders/ in vercel.json. No replacement added yet; a possible candidate for a later run is a verified app builder (e.g. Juice is design-only, so it doesn't fit).
+- Video category still full (6 tools).
+
+### Listing fixes
+- None beyond the Anything removal. Grok Build: the @Cursor → @Build mention switch takes effect today (Dec 7) in Slack/GitHub/Linear/Jira; the listing doesn't mention @Cursor, so no change needed.
+
+### Scanned but not added
+- Supabase Launch Week 16 Day 1 (Dec 7): supabase-swift v3 alpha reported by third parties but not yet on supabase.com/blog when checked — check again tomorrow. Black Falcon (anonymous #1 video model on Higgsfield Arena, rumored Wan 4.0, unconfirmed). Chronos-3 (Amazon time-series), MiniCPM5-15B-A2.5B (edge model), FLUNG 8B (BFL research-only), YandexGPT 4, Xing4.1-Preview, GLM-5.4 on Bedrock/BytePlus (distribution only), Copilot server-to-server auth GA (enterprise), Claude Code 2.1.334–2.1.337 (incremental), Claude for Apple Watch (consumer). Opus 5.5 and Mistral Vibe Desktop headlines were recycled older news (Sep 22 / Nov 17).
+
+### Shutdown / rename watch
+- **Shutdown:** Anything (handled above). Upcoming: Anything editor off Dec 11 / hosting off Jan 4; GPT-5/o3 retire Dec 11; FLUX 3.1 launch discount steps down Dec 17; Fish Audio Transcribe 1 retires Dec 31.
