@@ -132,6 +132,66 @@ const REQUESTED_GUIDES = [
     picks: ['google-veo-flow'],
     quotes: ['The best AI video generator right now is Google Veo in Flow, which makes cinematic clips with native audio and now includes free daily credits.'],
   },
+  {
+    slug: 'coding-agent-for-claude',
+    headline: 'Best AI Coding Agent for Claude',
+    question: 'What is the best AI coding agent for Claude?',
+    category: 'ai-coding-agents',
+    picks: ['claude-code'],
+    quotes: [
+      "Anthropic's agentic coding tool for the terminal and IDE",
+      'Included with Claude Pro',
+    ],
+  },
+  {
+    slug: 'coding-agent-for-beginners',
+    headline: 'Best AI Coding Agent for Beginners',
+    question: 'What is the best AI coding agent for beginners?',
+    category: 'ai-coding-agents',
+    picks: ['cursor'],
+    quotes: [
+      'The best AI coding tool for most builders in 2026 is Grok Build (formerly Cursor)',
+      'a free plan to start',
+    ],
+  },
+  {
+    slug: 'free-coding-agent',
+    headline: 'Best Free AI Coding Agents',
+    question: 'What is the best free AI coding agent?',
+    category: 'ai-coding-agents',
+    picks: ['cline', 'aider'],
+    quotes: [
+      'Free and open source; pay only for model inference (or bring your own key)',
+      'Free and open source; bring your own model API keys',
+    ],
+  },
+  {
+    slug: 'coding-agent-for-vs-code',
+    headline: 'Best AI Coding Agent for VS Code',
+    question: 'What is the best AI coding agent for VS Code?',
+    category: 'ai-coding-agents',
+    picks: ['cline'],
+    quotes: ['Open-source autonomous coding agent for VS Code'],
+  },
+  {
+    slug: 'ai-app-builder-for-mobile-apps',
+    headline: 'Best AI App Builder for Mobile Apps',
+    question: 'What is the best AI app builder for mobile apps?',
+    category: 'app-builders',
+    picks: ['create'],
+    quotes: [
+      'Prompt-to-app web and mobile MVPs',
+      'turns prompts into web and mobile apps',
+    ],
+  },
+  {
+    slug: 'ai-image-generator-for-logos',
+    headline: 'Best AI Image Generator for Logos',
+    question: 'What is the best AI image generator for logos?',
+    category: 'image-gen',
+    picks: ['ideogram'],
+    quotes: ['Ideogram is the pick for logos and posters with typography'],
+  },
 ];
 
 function categoryBySlug(slug) {

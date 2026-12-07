@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Newsletter from '../../components/Newsletter.astro';
 import data from '../../data/tools.json';
 import { SITE, clip, firstSentence, fmtDate } from '../../lib/site.js';
 import { comparisonsForCategory } from '../../lib/comparisons.js';
@@ -36,6 +37,7 @@ const jsonLd = [
 <p class="mut" style="margin:4px 0">{t.description}</p><div style="font-size:14px"><span style="color:var(--acc2)">Best for:</span> {t.bestFor}</div>
 <div class="price">Pricing: {t.pricingNote}</div></div>
 <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><a class="pill" href={t.affiliateUrl ?? t.url} target="_blank" rel={t.affiliateUrl ? 'sponsored nofollow noopener' : 'noopener'} aria-label={`Visit ${t.name} (opens in new tab${t.affiliateUrl ? ', affiliate link' : ''})`}>Visit ↗</a>{t.affiliateUrl && <a href="/disclosure/" class="aff">Affiliate link</a>}</div></li>))}</ol>
+<Newsletter />
 {comparisons.length > 0 && (
 <section aria-labelledby="compare"><h2 id="compare" style="margin-top:36px">Head-to-head comparisons</h2>
 <div class="card">{comparisons.map((cmp) => (
