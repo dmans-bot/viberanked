@@ -178,11 +178,8 @@ const REQUESTED_GUIDES = [
     headline: 'Best AI App Builder for Mobile Apps',
     question: 'What is the best AI app builder for mobile apps?',
     category: 'app-builders',
-    picks: ['create'],
-    quotes: [
-      'Prompt-to-app web and mobile MVPs',
-      'turns prompts into web and mobile apps',
-    ],
+    picks: ['google-ai-studio'],
+    quotes: ['prompt-to-app full-stack web and Android apps'],
   },
   {
     slug: 'ai-image-generator-for-logos',

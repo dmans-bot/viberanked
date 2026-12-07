@@ -787,7 +787,7 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 - **Added:** Copilot code review dependency vulnerability + license compliance scans (2026-12-03, public preview, off by default, Pro/Pro+/Max/Business/Enterprise, extra AI credits). Official: [GitHub Changelog](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/).
 
 ### Ranking slots
-- **Removed:** Anything (formerly Create), #7 in App Builders, because it is shutting down (editor off Dec 11). App Builders now has 6 tools. Added redirects /tool/create(/) → /category/app-builders/ in vercel.json. No replacement added yet; a possible candidate for a later run is a verified app builder (e.g. Juice is design-only, so it doesn't fit).
+- **Removed:** Anything (formerly Create), #7 in App Builders, because it is shutting down (editor off Dec 11). App Builders now has 6 tools. Added redirects /tool/create(/) → /category/app-builders/ in vercel.json. The new /best/ai-app-builder-for-mobile-apps/ guide (PR #6, merged Dec 6) picked Anything, so it now picks Google AI Studio (listing: "prompt-to-app full-stack web and Android apps"). Note: my first push (222fafc) broke the build on that guide; fixed in the follow-up commit. No replacement added yet; a possible candidate for a later run is a verified app builder (e.g. Juice is design-only, so it doesn't fit).
 - Video category still full (6 tools).
 
 ### Listing fixes
