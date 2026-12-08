@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -737,6 +737,48 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-08",
+      "tag": "App builder",
+      "title": "v0 CMS is in beta: when you build a blog, docs, changelog, portfolio or listings site, v0 sets up v0-cms so you edit posts, pages and products in a CMS tab next to your preview, no code required. Content is stored as Markdown in your repo, and with a connected Git repo every save is committed and pushed on a working branch (never your base branch); run it locally with npx v0-cms start",
+      "url": "https://v0.app/docs/cms"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Coding agent",
+      "title": "Grok Build Cloud Agents are now multiplayer by default: mention @Build in Slack or Microsoft Teams (or @cursor on GitHub PRs) and teammates can add context or steer a running agent in the thread. Agents on shared surfaces run under a team-owned service account, so personal secrets and files never reach the VM, while each turn uses the steering teammate's auth, approvals, PR/commit credit and billing. Admins control it with Team Followups in Cloud Agents settings",
+      "url": "https://cursor.com/changelog/multiplayer-slack"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Coding agent",
+      "title": "OpenAI adds the Capture plugin to Codex: mention @Capture and Codex records your running app as a screenshot, before-and-after pair or short captioned video walkthrough, and can attach the reviewed capture to a GitHub pull request or GitLab merge request. Install it from Plugins in the ChatGPT desktop app (Enterprise admins must enable access)",
+      "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Video",
+      "title": "Alibaba launches HappyWan, an all-in-one video model that generates up to 45 seconds in one pass at 480P/720P/1080P, with text-to-video, first/last-frame image-to-video, omni-modal reference-to-video (up to 70 references), editing and video extension. API on Alibaba Cloud Model Studio billed per second (international: $0.05/$0.10/$0.20 per second at 480P/720P/1080P); also available in Runway and Pika on day one",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/happywan"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Voice",
+      "title": "Cohere releases Transcribe 2 (2B) and Transcribe 2 Nano (450M), open-weight Apache 2.0 speech recognition models it says top the Open ASR Leaderboard: 14 languages, word-level timestamps, automatic language detection and verbatim or clean transcripts. Weights on Hugging Face, plus the Cohere API, Model Vault and OpenRouter ($0.000025/sec for Transcribe 2, $0.00000833/sec for Nano)",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Coding agent",
+      "title": "Cognition launches Devin Red Teaming, generally available in Devin Security: a swarm of agents attacks your verified live systems (unauthenticated, at each privilege level, or from inside your network), proves each vulnerability with a video and repro steps tied to your code, then opens PRs with fixes and retests. Every organization gets one free full red-team assessment through January 2027",
+      "url": "https://devin.ai/blog/red-teaming"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Deployment",
+      "title": "Supabase Launch Week 16, Day 1: Storage Versioning (public alpha) adds an undo for buckets. Turn on versioning and Storage keeps earlier versions of overwritten or deleted files, which you can list and restore from the dashboard or supabase-js 2.116.0+; lifecycle rules control how long old versions stay. No extra fee, but old versions count toward storage size",
+      "url": "https://supabase.com/blog/storage-versioning"
+    },
     {
       "date": "2026-12-06",
       "tag": "App builder",

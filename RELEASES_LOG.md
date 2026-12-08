@@ -798,3 +798,26 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - **Shutdown:** Anything (handled above). Upcoming: Anything editor off Dec 11 / hosting off Jan 4; GPT-5/o3 retire Dec 11; FLUX 3.1 launch discount steps down Dec 17; Fish Audio Transcribe 1 retires Dec 31.
+
+## 2026-12-08 (daily release scan, covering Dec 6–8)
+
+### Releases feed
+- **Added:** v0 CMS beta (2026-12-08): git-based CMS tab next to the preview; content stored as Markdown in the repo, saves committed and pushed to a working branch; `npx v0-cms start` locally. Official: [v0 docs](https://v0.app/docs/cms), [@v0](https://x.com/v0/status/2130276389123428529).
+- **Added:** Grok Build multiplayer Cloud Agents (2026-12-07): teammates steer a running agent from Slack/Teams/Linear/Jira/GitHub; team-owned service accounts, per-user auth/attribution/billing; Team Followups setting. Official: [changelog](https://cursor.com/changelog/multiplayer-slack), [@build](https://x.com/build/status/2130018821020987417).
+- **Added:** Codex Capture plugin (2026-12-07): screenshots, before/after pairs and captioned video walkthroughs of your running app, attachable to GitHub PRs / GitLab MRs. Official: [OpenAI Help Center](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex), [@OpenAIDevs](https://x.com/OpenAIDevs/status/2130036423755780118).
+- **Added:** Alibaba HappyWan (2026-12-07): up to 45 s video in one pass, up to 70 references, editing + extension; Model Studio per-second API (international $0.05/$0.10/$0.20 per s at 480P/720P/1080P); day-one in Runway and Pika (listed tools). Official: [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/happywan).
+- **Added:** Cohere Transcribe 2 + Transcribe 2 Nano (2026-12-07): Apache 2.0 open-weight ASR (2B / 450M), 14 languages, word timestamps, language detection; OpenRouter $0.000025/s and $0.00000833/s. Official: [Cohere blog](https://cohere.com/blog/transcribe-2).
+- **Added:** Devin Red Teaming (2026-12-07): GA in Devin Security; agent swarm attacks verified live systems, proves findings, opens fix PRs; one free full assessment per org through Jan 2027. Official: [Devin blog](https://devin.ai/blog/red-teaming).
+- **Added:** Supabase Storage Versioning, public alpha (2026-12-07, Launch Week 16 Day 1): bucket versioning + restore in dashboard/supabase-js 2.116.0+, lifecycle rules; no extra fee beyond storage. Official: [Supabase blog](https://supabase.com/blog/storage-versioning).
+
+### Ranking slots
+- No new ranking tools. App Builders still has 6 tools (open 7th slot after Anything); no verified, clearly deserving replacement found this run. Video category still full (6); HappyWan is a model available through listed Runway/Pika, not a new product slot. Voice has 7; Cohere Transcribe 2 is a model, not a builder product.
+
+### Listing fixes
+- None needed. Re-verified: v0 (Free; Plus $30/user/mo; a Business $100/user/mo tier also exists) on v0.app/pricing; Supabase (Free; Pro $25/mo) on supabase.com/pricing; Grok Build (Free, Plus $8, Super $100, Ultra $200) on grok.com/pricing. Grok Build listing doesn't reference @Cursor mentions, so the multiplayer change needs no listing edit. Anything closure page still live (anything.com/docs/closure, 200).
+
+### Scanned but not added
+- Kimi-K2.7-Code (third-party "Dec 6 open-sourced" coverage, but the Hugging Face repo dates to June 11, 2026 — recycled); Kimi Code desktop embedded browser (Dec 8, China-first minor feature); Ling-3.2-flash open weights on Hugging Face (Dec 6 evening Arizona time; model announced Nov 5 and skipped then); GitHub Copilot Fusion deep-dive blog (Dec 7; Fusion GA already in feed Oct 28); Claude Projects beta on Team/Enterprise (no publish date on the official article; Team orgs default-on Dec 9 — recheck); Claude QuickBooks connector (Dec 8, business/consumer); Claude Code 2.1.339 (incremental, Haiku 5.5 on Bedrock/Vertex/Foundry); Vercel screen-relay Sandbox desktop streaming (Dec 7) and Workflow SDK rate limits (Dec 8) (minor); Tinsel Alpha stealth model on AI Gateway (Dec 4, stealth); Gemini 4 Carbon/Argon price doubling (already in feed Dec 1); Mistral Clipstral (Nov 30, already skipped); Replit making Gemini 4 Neon its default model (company usage, not a product change); Nvidia/Microsoft/OpenAI/Notion context-interoperability consortium (no product yet); Google A2UI 1.0 (protocol; no official date verified); OpenAI Poincaré claim (research); Spirit v1.8 (robotics). Supabase LW16 Day 2 (Dec 8) still sealed when checked — check tomorrow. X reads hit a shared rate limit (429) late in the scan; official pages were used to verify.
+
+### Shutdown / rename watch
+- No new shutdowns, renames or listed-plan price changes. Upcoming: Anything editor off Dec 11 / hosting off Jan 4; GPT-5/o3 retire Dec 11 (no listing references them); Claude Projects default-on for Team orgs Dec 9; FLUX 3.1 launch discount steps down Dec 17; Fish Audio Transcribe 1 retires Dec 31; Devin Red Teaming free assessment offer ends Jan 2027.
