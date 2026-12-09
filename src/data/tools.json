@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -737,6 +737,36 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-08",
+      "tag": "Image",
+      "title": "Google launches Nano Banana 3 (gemini-nano-banana-3), its most precise image model: tap, doodle or prompt to isolate and edit one object while the rest of the scene stays intact, split a flat image into editable layers, make transparent backgrounds, recolor with exact hex codes or restyle text by font name, request layered SVG output with editable text, and upscale to 8K. Rolling out in the Gemini app, Google Flow, AI Studio and tools like Figma; GA in the Gemini API on the paid tier only (no free tier) at the same per-image price as Nano Banana 2.1: $0.0336 per 1K image, $0.113 at 4K, $0.3402 at 8K",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "LLM",
+      "title": "Meta releases Muse Ember 1.1, an update to its smallest Muse model for coding subtasks and agent volume work: higher agent, coding and multimodal scores (40.8 on the Artificial Analysis Intelligence Index vs 36.1 for Ember 1.0) at about half the cost per task. API model muse-ember-1.1 on the Meta Model API and Muse Code, free for its first week, then $0.07 input / $0.35 output per MTok (30% below Ember 1.0, no long-prompt premium, $0.002 cached input); 1M-token context, up to 512K output. Also on Google Cloud, Cloudflare, OpenRouter, Vercel and others",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Agents",
+      "title": "Nous Research ships Hermes Agent 1.0, 'The Olympus Release', out of beta: a redesigned Desktop app and Webapp, Hermes Cloud machines that appear automatically after sign-in, opt-in control of your own computer by a remote or cloud agent (ask every time or always allow), background start at login, crash-resumed subagents, one screen for every MCP server, multi-machine group chats and a plugin catalog of 2,900+ entries",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Voice",
+      "title": "ElevenLabs adds Memory and Routines to ElevenAgents: Memory (private beta, on request) builds a per-customer record of preferences and details from each conversation so voice and chat agents start with context; Routines (public beta) are multi-step workflows built in a visual editor or with ElevenAgents Architect that run from a webhook, a schedule, by hand or when a call or chat ends",
+      "url": "https://elevenlabs.io/blog/memory-and-routines"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Deployment",
+      "title": "Supabase Launch Week 16, Day 2: scoped access for Supabase MCP (public alpha). OAuth apps can limit an agent to the projects you pick and to the role of the teammate who connected it, and MCP elicitations make the agent ask before destructive SQL or creating a paid project or branch; Edge Function secrets are typed in the Supabase Dashboard so they never pass through the agent. Works with Claude, Claude Code, ChatGPT, Codex, Grok Build and Antigravity CLI via your own OAuth app; n8n Cloud supports it today",
+      "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp"
+    },
     {
       "date": "2026-12-08",
       "tag": "App builder",
