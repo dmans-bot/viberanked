@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -737,6 +737,48 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-09",
+      "tag": "Image",
+      "title": "Midjourney releases V9 and makes it the default model on web and Discord: closer prompt following with prompts up to 4x longer than V8.2, more reliable text and typography (including longer passages), sharper small details, a new Thinking mode (--thinking) for complex prompts, a 4K upscaler that replaces the Subtle/Creative 2K upscalers, one-direction tiling (--tile x / --tile y) and live image previews in the prompt bar as you type. Edits on V9 images still run on the updated V8.2 Edit Model. Plans unchanged (from $10/mo); past subscribers without a current plan get 25 free V9 images",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Open model",
+      "title": "Ideogram releases Ideogram 4.6 Dev, its first open-weights image model: a 9.3B diffusion model for precise instruction-based editing (one sentence changes one thing, the rest stays) plus text-to-image, following natural language or JSON prompts. Full weights on Hugging Face in bf16 (38 GB), fp8 (21 GB) and nf4 (14 GB) that fit on one 24 GB GPU; free for commercial use by businesses under $1M a year in revenue, non-commercial above that without a separate agreement. Day-one support in ComfyUI",
+      "url": "https://ideogram.ai/models/4.6-dev/"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Video",
+      "title": "Black Forest Labs launches FLUX 3.1 Video: one API endpoint for video with synchronized audio from text, a start frame, or Omni Reference mixing up to 8 images, video clips and audio tracks, plus prompt-based editing of existing clips (outfit/subject swaps, virtual try-on, driving video). Debuts #1 on Design Arena's reference-to-video leaderboards; 5–20 s clips up to 4K. Pay as you go per output second, e.g. Quality text/image-to-video HD $0.12/s list ($0.06/s at 50% off until Dec 23), Fast tier from $0.10/s",
+      "url": "https://bfl.ai/blog/flux-3-1-video"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Coding agent",
+      "title": "Google starts a 30-day pilot that lets personal Google AI Ultra subscribers use their plan inside third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi get Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite through a 'Google AI Ultra plan' sign-in, with a separate monthly allowance that doesn't touch Antigravity, Gemini app or AI Studio limits. No extra charge from Google; runs through January 9, 2027; personal @gmail.com accounts only (not Workspace, Pro/Plus or Ultra for Business)",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Agents",
+      "title": "Anthropic makes async tools generally available in the Claude Messages API (also in Claude Managed Agents, public beta): your app can tell Claude a tool result is coming later, so the agent keeps working on other tasks while a long test suite, build or data job runs, then picks up the result when it arrives. Works on Claude Opus 4.8 and newer, on the Claude Platform, AWS and Google Cloud; Messages API only on Bedrock, Vertex (Google-managed) and Foundry",
+      "url": "https://claude.com/resources/articles/async-tools"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Deployment",
+      "title": "Supabase Launch Week 16, Day 3: the Trusted Partner Program. Partner integrations (data pipelines, sync and observability tools) connect to your database with their own Postgres role and a short-lived OAuth token instead of your database password; you see the access level on the consent screen, can tell their queries apart in the logs, and revoke them from organization settings. Builders get a Management API endpoint that creates the role; requires Postgres 17+, no branches or dedicated pooler yet",
+      "url": "https://supabase.com/blog/secure-database-access-for-trusted-partners"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Design",
+      "title": "Canva launches Cora, its new AI creative agent replacing Canva AI 2.0: a single agent that builds and edits whole projects (websites, presentations, videos, whiteboards, emails, social posts and full campaigns) right in the editor, with everything fully editable and on-brand. Built on frontier reasoning models plus Canva's own Craft and Brush models; rolling out to Canva Free, Pro and Business users worldwide",
+      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    },
     {
       "date": "2026-12-08",
       "tag": "Image",
