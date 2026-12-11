@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -62,7 +62,7 @@
           "description": "Cognition's agentic IDE (formerly Windsurf) with an Agent Command Center for local and cloud agents.",
           "pricing": "freemium",
           "bestFor": "Managing many local and cloud coding agents from one editor",
-          "pricingNote": "Free plan; Pro $20/mo, Max $200/mo, Teams $80/mo + $40/seat",
+          "pricingNote": "Free plan; Pro $20/mo, Max $200/mo; Teams $80/mo flat for up to 100 members (no per-seat price)",
           "verifiedSource": "https://devin.ai/pricing"
         },
         {
@@ -737,6 +737,36 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-11",
+      "tag": "App builder",
+      "title": "Lovable adds an agent browser: Lovable can now use websites and your accounts for you, for example to check an order on a supplier's portal or read a dashboard behind a login, working in a cloud browser it runs for you or in your own Chrome-based browser with the Lovable extension. It asks first before a consequential step you didn't ask for (like paying or sending something), never reads your passwords and hands you the browser when a site needs a sign-in code; browser work counts as chat usage, with no separate charge for the browser",
+      "url": "https://docs.lovable.dev/changelog"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "LLM",
+      "title": "Gemini API announces prompt caching and pricing changes for all Gemini 4 models, effective January 12, 2027: cache writes will cost 1.25x your service tier's base input rate, and in exchange caching gets more predictable with a default minimum 5-minute TTL for the 95% cached-read discount (0.05x). You can opt out of cache writes ahead of time",
+      "url": "https://ai.google.dev/gemini-api/docs/caching"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "Agents",
+      "title": "Anthropic takes Claude Duet out of research preview, with no waitlist: the proactive work agent app that checks connected tools like email and calendar and picks up tasks without being asked is now on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers in 150+ countries (not yet the EEA, UK or Switzerland). It finishes more of the work, asks about a third less often before email, calendar and document tasks, lets you watch its browser and take over at any time, and still checks before important actions like sending an email or making a purchase. On Team plans it turns on December 17, 2026 unless owners change the setting",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "Voice",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models in the Gemini API and Google AI Studio. Transcribe 1 (batch) handles audio up to 8 hours with word-level timestamps, up to 8-speaker diarization on recordings under 15 minutes, 1,000 custom terms and 93 languages at $1.25 audio input / $7.50 text output per 1M tokens (about $0.0032/min, 37% below Gemini 3.5 Transcribe). Transcribe Live 1 (Live API) is built for real-time voice agents and noisy 8 kHz phone calls in 88 languages, ranked #1 for streaming on Voice Arena per Google, at $2.50 / $15.00 per 1M tokens. Both have a free tier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "Deployment",
+      "title": "Supabase Launch Week 16, Day 4: Supabase CLI v3 with agentic debugging, plus Connected Logs. Your coding agent can read production logs (new supabase logs command) and query your database read-only from the terminal; commands now target the local stack by default, remote changes need --remote and a confirmation (agents and CI must pass --yes), and pg-delta is the default schema diff engine (v3 has breaking changes, see the migration guide). Connected Logs records request, Auth user, session and trace IDs across services, with new Timeline and User views in the Dashboard and the same IDs usable from the CLI and MCP server",
+      "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging"
+    },
     {
       "date": "2026-12-09",
       "tag": "Image",
