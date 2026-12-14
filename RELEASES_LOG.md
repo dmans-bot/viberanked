@@ -887,3 +887,23 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns or renames. Anything editor goes off **today (Dec 11)** / hosting off Jan 4 (already removed from rankings; closure entry in feed); GPT-5/o3 retire today (no listing references them). Upcoming: Muse Ember 1.1 free week ends Dec 15; Claude Projects and Claude Duet default-on for Team orgs Dec 17; FLUX 3.1 Image discount ends Dec 17, Video discount Dec 23; Fish Audio Transcribe 1 retires Dec 31; Google AI Ultra coding-agent pilot ends Jan 9, 2027; Gemini 4 cache-write pricing starts Jan 12, 2027; Devin Red Teaming free assessment offer ends Jan 2027.
+
+## 2026-12-14 (daily release scan, covering Dec 11–14)
+
+### Releases feed
+- **Added:** DeepSeek V4.1-Flash-1214 (2026-12-14): live on web/app/API with unchanged API calls; open weights; stronger agentic capabilities, parallel tool calls, long-horizon computer use, better vibe coding. Official: [Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214), [@deepseek_ai](https://x.com/deepseek_ai/status/2132452693746864478), deepseek.com banner.
+- **Added:** GPT-6.3 Astra (2026-12-11) — **big frontier launch**: new OpenAI flagship, native audio/video understanding, persistent mode in Codex + Responses API, 3x usage vs 6.2 on Plus/Pro/Business, API `gpt-6.3-astra` at unchanged $8 / $0.40 cached / $40 per 1M, 25% faster serving. Missed by the Dec 11 morning scan (launched later that day). Official: [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/).
+- **Added:** Custom GPTs retired across ChatGPT plans (2026-12-11, 10 AM PT; FedRAMP/deferred Enterprise until Feb 28, 2027; creators pointed to plugins). Official: [OpenAI Help Center](https://help.openai.com/en/articles/8554397-creating-a-gpt).
+- **Added:** Supabase Launch Week 16 Day 5 (2026-12-11): six official SDK releases (Flutter v3 beta; Swift v3, Python v3, Kotlin v4, Go v0.1 alpha; Terraform provider beta) + Realtime Replay GA. Official: [Supabase blog: SDKs](https://supabase.com/blog/official-supabase-sdks), [Realtime Replay GA](https://supabase.com/blog/realtime-replay-generally-available).
+
+### Ranking slots
+- No ranking changes. Video still full (6); no new video tool this window. App Builders still has 6 tools (open 7th slot); nothing clearly deserving found. GPT-6.3 Astra is a model inside the listed OpenAI API / OpenAI Codex / ChatGPT tools, so no new slot.
+
+### Listing fixes
+- None needed. OpenAI API, Codex, GPT Image and Supabase listings are generic and still accurate (Supabase Free plan / Pro from $25 still on supabase.com/pricing).
+
+### Scanned but not added
+- Perplexity Agent API browser tool (official changelog says only "December 2026"; the Dec 10 date is from third parties and the blog fetch got a 403, so the exact day couldn't be confirmed). GPT-6.3 Astra in GitHub Copilot (Dec 11), Grok Build, Perplexity apps/Agent API (Dec 12) (distribution). MAI Code 2.1 (Dec 10, benchmarks only, no API yet). Claude: Dispatch in Cowork retired Dec 11 (minor feature), VS Code terminal questions (Dec 13), status-page uptime change (minor). ChatGPT Advanced/Standard Voice merged into GPT-Live (Dec 11, consumer). Hermes Agent 1.0.2/1.0.3 (patch releases), Nous advanced-delegation plugin, Codex CLI 0.177.3, Copilot CLI 1.0.126 prereleases, Gemini CLI nightlies, Qwen Code v0.30.0 (incremental). Base44 self-managed GitLab sync (Enterprise only), Dify 1.21.0, Exa 3.1, CrewAI 1.15.52, Pydantic AI 2.81.0 (minor). Grok 1.6T EU training summary (unannounced; Grok 4.7 still newest on xAI's model page). Aleph Alpha Bienenelfe-Mini, Minico M2, Qwen-SVG, Molmo 3 (niche/research). GitHub Copilot Day livestream is Tue Dec 15; check tomorrow.
+
+### Shutdown / rename watch
+- Custom GPTs retired Dec 11 (added). GPT-5 / GPT-5 mini / nano sunset Dec 11 (no listing references them). Upcoming: Muse Ember 1.1 free week ends Dec 15; Claude Projects and Claude Duet default-on for Team orgs Dec 17; FLUX 3.1 Image discount ends Dec 17, Video discount Dec 23; Rocket.new closes Dec 31 (not listed); Fish Audio Transcribe 1 retires Dec 31; Anything hosting off Jan 4; Google AI Ultra coding-agent pilot ends Jan 9, 2027; Gemini 4 cache-write pricing starts Jan 12, 2027; Claude Opus/Sonnet 4.5 sunset on Perplexity APIs Jan 22, 2027.

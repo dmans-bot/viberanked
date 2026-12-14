@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -737,6 +737,30 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-14",
+      "tag": "Open model",
+      "title": "DeepSeek updates V4.1 Flash to V4.1-Flash-1214, live across web, app and API with unchanged API calls, plus open weights on Hugging Face and ModelScope: stronger agentic capabilities and faster task completion through parallel tool calls, major improvements to long-horizon computer use (with a setup guide for computer-use agents) and better vibe coding from short prompts. DeepSeek says it rivals open models several times its size, with a gap remaining to leading proprietary models",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Frontier model",
+      "title": "OpenAI releases GPT-6.3 Astra, its new flagship for coding, visual design and professional work, and the first Astra model that natively understands audio and video. It's rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise (3x the usage of GPT-6.2 Astra on Plus, Pro and Business) and in the API as gpt-6.3-astra at unchanged prices ($8 input, $0.40 cached input, $40 output per 1M tokens), served 25% faster. A new persistent mode in Codex and the Responses API lets it work on one hard task for hours, sometimes more than a day. OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "LLM",
+      "title": "OpenAI retires custom GPTs across ChatGPT plans: from December 11, 2026 (10 AM Pacific) custom GPTs are unavailable for most accounts, with existing chat history kept; creators are pointed to plugins instead. FedRAMP and Enterprise workspaces with an approved deferral have until February 28, 2027, and voice with custom GPTs ended December 11 for everyone",
+      "url": "https://help.openai.com/en/articles/8554397-creating-a-gpt"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Deployment",
+      "title": "Supabase Launch Week 16, Day 5: six official SDK releases built to work better with coding agents through typed APIs: Flutter v3 (beta), Swift v3, Python v3 and Kotlin v4 (alpha, now owned by Supabase), a new official Go SDK (alpha) and the Supabase-owned Terraform provider (beta); the Flutter, Swift, Python and Kotlin upgrades have breaking changes. Realtime Replay is also generally available: persisted Broadcast messages (now from client libraries and the REST API too) are replayed to users who join or reconnect, up to 100 messages, stored in realtime.messages in your own Postgres with RLS",
+      "url": "https://supabase.com/blog/official-supabase-sdks"
+    },
     {
       "date": "2026-12-11",
       "tag": "App builder",
