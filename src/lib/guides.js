@@ -189,6 +189,50 @@ const REQUESTED_GUIDES = [
     picks: ['ideogram'],
     quotes: ['Ideogram is the pick for logos and posters with typography'],
   },
+  {
+    slug: 'agent-framework-for-python',
+    headline: 'Best AI Agent Framework for Python',
+    question: 'What is the best AI agent framework for Python?',
+    category: 'agent-frameworks',
+    picks: ['openai-agents-sdk', 'pydantic-ai'],
+    quotes: [
+      'The best AI agent framework for TypeScript and Next.js builders is the Vercel AI SDK; for Python, start with the OpenAI Agents SDK or Pydantic AI.',
+      'Type-safe Python agent framework',
+    ],
+  },
+  {
+    slug: 'ai-app-builder-for-non-coders',
+    headline: 'Best AI App Builder for Non-Coders',
+    question: 'What is the best AI app builder for non-coders?',
+    category: 'app-builders',
+    picks: ['lovable'],
+    quotes: [
+      'The best AI app builder for most people is Lovable: describe your app in chat and get a polished, full-stack web app with a free plan to try it.',
+      'Non-devs shipping polished MVPs fast',
+    ],
+  },
+  {
+    slug: 'free-ai-image-generator',
+    headline: 'Best Free AI Image Generators',
+    question: 'What is the best free AI image generator?',
+    category: 'image-gen',
+    picks: ['gpt-image-chatgpt', 'nano-banana-gemini'],
+    quotes: [
+      'The best AI image generator for raw aesthetics is Midjourney (paid only, from $10/mo).',
+      'For images with readable text and step-by-step edits, use GPT Image in ChatGPT; for fast conversational editing, use Nano Banana in Gemini (both have free usage).',
+    ],
+  },
+  {
+    slug: 'llm-api-for-coding-agents',
+    headline: 'Best LLM API for Coding Agents',
+    question: 'What is the best LLM API for coding agents?',
+    category: 'llm-apis',
+    picks: ['anthropic-api'],
+    quotes: [
+      'The best LLM API for coding and agentic apps is the Anthropic API (Claude)',
+      'Coding and agentic workloads',
+    ],
+  },
 ];
 
 function categoryBySlug(slug) {

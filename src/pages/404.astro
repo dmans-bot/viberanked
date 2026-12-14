@@ -1,8 +1,31 @@
 ---
 import Base from '../layouts/Base.astro';
 import data from '../data/tools.json';
+import { getGuides } from '../lib/guides.js';
+
+const popularSlugs = [
+  'ai-app-builder-for-mobile-apps',
+  'coding-agent-for-beginners',
+  'coding-agent-for-claude',
+  'free-coding-agent',
+  'ai-image-generator-for-logos',
+];
+const bySlug = new Map(getGuides().map((g) => [g.slug, g]));
+const popular = popularSlugs.map((slug) => {
+  const guide = bySlug.get(slug);
+  if (!guide) throw new Error(`404 popular guide missing: ${slug}`);
+  return guide;
+});
 ---
 <Base title="Page not found | Vibe Ranked" description="That page doesn't exist. Browse the Vibe Ranked AI tool leaderboards instead." noindex>
-<h1 style="margin-top:60px">Page not found</h1><p class="mut">That page moved or never existed. Try a leaderboard:</p>
-<ul>{data.categories.map(c=>(<li><a href={`/category/${c.slug}/`} style="text-decoration:underline">{c.headline}</a></li>))}</ul>
+<h1 style="margin-top:60px">Page not found</h1>
+<p class="mut">That page moved or never existed. Go back <a href="/" style="text-decoration:underline">home</a>, or try a popular guide or a leaderboard.</p>
+<h2 style="margin-top:32px">Popular guides</h2>
+<div class="card">{popular.map((g) => (
+<a class="row" href={g.path}><span style="flex:1">{g.headline}</span></a>
+))}</div>
+<h2 style="margin-top:32px">Categories</h2>
+<div class="card">{data.categories.map((c) => (
+<a class="row" href={`/category/${c.slug}/`}><span style="flex:1">{c.headline}</span></a>
+))}</div>
 </Base>

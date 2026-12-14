@@ -1,5 +1,18 @@
 // Vercel serverless function: adds a newsletter subscriber to the Resend segment.
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+// Form JS sets `ts` when the form is parsed. Reject anything quicker than this,
+// and anything so old it cannot be a form the visitor still has open.
+const MIN_FORM_MS = 2000;
+const MAX_FORM_MS = 7 * 24 * 60 * 60 * 1000;
+
+function formTimingError(body) {
+  const ts = Number(body.ts);
+  if (!Number.isFinite(ts) || ts <= 0) return 'Please wait a moment and try again.';
+  const elapsed = Date.now() - ts;
+  if (elapsed < MIN_FORM_MS) return 'Please wait a moment and try again.';
+  if (elapsed > MAX_FORM_MS) return 'This form expired. Refresh the page and try again.';
+  return '';
+}
 
 function send(res, status, body) {
   res.statusCode = status;
@@ -20,10 +33,13 @@ async function readBody(req) {
 export default async function handler(req, res) {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return send(res, 405, { ok: false, error: 'Method not allowed' }); }
   const body = await readBody(req);
-  // Honeypot: real users never fill the hidden "company" field. Pretend success for bots.
-  if (body.company) return send(res, 200, { ok: true });
+  // Honeypot: real users never fill the hidden "company" field. Pretend success for bots
+  // and do not call Resend. Checked before timing so a filled trap still looks successful.
+  if (String(body.company ?? '').length > 0) return send(res, 200, { ok: true });
   const email = String(body.email || '').trim().toLowerCase();
   if (!email || email.length > 254 || !EMAIL_RE.test(email)) return send(res, 400, { ok: false, error: 'Please enter a valid email address.' });
+  const timingError = formTimingError(body);
+  if (timingError) return send(res, 400, { ok: false, error: timingError });
 
   const key = process.env.RESEND_API_KEY, segment = process.env.RESEND_SEGMENT_ID;
   if (!key || !segment) return send(res, 500, { ok: false, error: 'Newsletter is not configured.' });
