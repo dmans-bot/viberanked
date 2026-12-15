@@ -907,3 +907,27 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - Custom GPTs retired Dec 11 (added). GPT-5 / GPT-5 mini / nano sunset Dec 11 (no listing references them). Upcoming: Muse Ember 1.1 free week ends Dec 15; Claude Projects and Claude Duet default-on for Team orgs Dec 17; FLUX 3.1 Image discount ends Dec 17, Video discount Dec 23; Rocket.new closes Dec 31 (not listed); Fish Audio Transcribe 1 retires Dec 31; Anything hosting off Jan 4; Google AI Ultra coding-agent pilot ends Jan 9, 2027; Gemini 4 cache-write pricing starts Jan 12, 2027; Claude Opus/Sonnet 4.5 sunset on Perplexity APIs Jan 22, 2027.
+
+## 2026-12-15 (daily release scan, covering Dec 14–15)
+
+### Releases feed
+- **Added:** PixVerse V7 (2026-12-15): up to 60 s in one generation, native audio, up to 2K, 0.1 s shot timing, multi-style; was the anonymous "Kung Fu Santa" #1 on Artificial Analysis text-to-video. Official: [@PixVerse](https://x.com/PixVerse/status/2132648926906097676), pixverse.ai/en/blog.
+- **Added:** OpenAI Skydive (2026-12-14) — **big launch**: real-time computer use in the ChatGPT Mac app by voice or text, 10x+ faster than existing ChatGPT computer use; Pro (outside EEA/UK/CH) and Business Premium; Windows coming. Official: [OpenAI](https://openai.com/index/meet-skydive/), [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+- **Added:** ChatGPT Chat + Work merged; **ChatGPT and Codex now share one usage allowance** on Plus/Pro/Business (Instant text chats unlimited) (2026-12-14). Official: [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+- **Added:** Kling 4.5 Preview (2026-12-14): 45 s single-pass clips, multilingual dialogue/lip sync, MCP + CLI, API for select enterprise/devs; up to 50% off launch week. Official: [@Kling_ai](https://x.com/Kling_ai/status/2132491106470564172).
+- **Added:** Claude Design built into Claude; standalone claude.ai/design closed Dec 14. Official: [Claude changelog](https://claude.com/changelog).
+- **Added:** Google's new Gemini agent (2026-12-14): free, proactive, Agent tab in US/CA/AU/KR; agentic Gemini Live globally (70+ languages). Official: [Google blog](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/).
+- **Added:** MiniMax M4 Highspeed (2026-12-14): 200+ TPS, $1.60/$6.20 per 1M tokens. Official: [@MiniMax_AI](https://x.com/MiniMax_AI/status/2132492682094133596).
+
+### Ranking slots
+- **Added PixVerse to Video Generation (#7)**, filling the open video slot: freemium — free Basic plan; Standard $10/mo ($8/mo yearly), Pro $30, Premium $60 (Ultra $249). Verified on [app.pixverse.ai/subscribe](https://app.pixverse.ai/subscribe).
+
+### Listing fixes
+- **Updated:** Kling AI description from Kling 4.0 (30 s) to Kling 4.5 Preview (45 s, dialogue/lip sync).
+- **Updated:** OpenAI Codex pricing note — Codex now shares one usage allowance with ChatGPT (source: ChatGPT release notes Dec 14).
+
+### Scanned but not added
+- Grok Bot app building + hosting (Dec 14): only third-party coverage and @grok replies found, no official announcement page — recheck. Claude Home Screen widgets beta (Dec 14, consumer). Fish Audio Realtime1-Mini open weights (Dec 14, niche voice). Devin Outcomes/Budgets and ChatGPT Business quota in Devin (Dec 14, enterprise). Claude Code background auto-compact (minor). Runway Agent Swap (minor). OpenAI RSI policy, Perplexity funding (news). Replit Gov LOI (news).
+
+### Shutdown / rename watch
+- claude.ai/design standalone site closed Dec 14 (feature moved into Claude; no listing references it). Upcoming: Muse Ember 1.1 free week ends today Dec 15; Claude Projects/Duet default-on for Team orgs Dec 17; FLUX 3.1 Image discount ends Dec 17, Video Dec 23; Kling 4.5 launch-week discount ends ~Dec 21; Fish Audio Transcribe 1 retires Dec 31; Gemini 4 cache-write pricing Jan 12, 2027.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -40,8 +40,8 @@
           "description": "OpenAI's coding agent across the desktop app, CLI, IDE and cloud.",
           "pricing": "freemium",
           "bestFor": "ChatGPT users delegating coding tasks locally or in the cloud",
-          "pricingNote": "Included in ChatGPT plans, including a limited Free tier; Plus $20/mo, Pro from $100/mo; or API key",
-          "verifiedSource": "https://openai.com/codex/"
+          "pricingNote": "Included in ChatGPT plans, including a limited Free tier; Plus $20/mo, Pro from $100/mo (Codex shares one usage allowance with ChatGPT); or API key",
+          "verifiedSource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         },
         {
           "rank": 4,
@@ -310,7 +310,7 @@
           "slug": "kling-ai",
           "name": "Kling AI",
           "url": "https://kling.ai",
-          "description": "Kuaishou's text/image-to-video generator; Kling 4.0 makes up to 30-second clips in one pass, now with native 4K and 10-bit HDR output.",
+          "description": "Kuaishou's text/image-to-video generator; Kling 4.5 Preview makes up to 45-second clips in one pass with multilingual dialogue and lip sync.",
           "pricing": "freemium",
           "bestFor": "Realistic motion and image-to-video workflows",
           "pricingNote": "Free basic plan + paid plans",
@@ -348,6 +348,17 @@
           "bestFor": "Budget-friendly video generation",
           "pricingNote": "Paid plans; one-time free trial credits for new users",
           "verifiedSource": "https://hailuoai.video/subscribe"
+        },
+        {
+          "rank": 7,
+          "slug": "pixverse",
+          "name": "PixVerse",
+          "url": "https://pixverse.ai",
+          "description": "AI video generator; PixVerse V7 makes up to 60-second clips in one generation with native audio, up to 2K, and shot timing down to 0.1s.",
+          "pricing": "freemium",
+          "bestFor": "Long single-take clips with precise timing and native audio",
+          "pricingNote": "Free Basic plan; Standard $10/mo ($8/mo billed yearly), Pro $30/mo, Premium $60/mo; paid plans include free V7 generations",
+          "verifiedSource": "https://app.pixverse.ai/subscribe"
         }
       ]
     },
@@ -737,6 +748,48 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-15",
+      "tag": "Video",
+      "title": "PixVerse V7 launches: up to 60-second videos in a single generation with native audio, up to 2K output, camera moves, cuts and dialogue timed to 0.1s, and realistic, anime, illustration and collage styles in one model; PixVerse says it was the anonymous 'Kung Fu Santa' model that hit #1 for text-to-video on Artificial Analysis. Paid plans include free V7 generations",
+      "url": "https://x.com/PixVerse/status/2132648926906097676"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Agents",
+      "title": "OpenAI launches Skydive in the ChatGPT Mac app: speak or type and it clicks, types and moves between your apps in real time, over 10x faster than ChatGPT's existing computer use, or points to the right controls so you can do it yourself; rolling out to Pro users outside the EEA, UK and Switzerland and Business users with a Premium seat, with Windows coming",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Coding agent",
+      "title": "ChatGPT merges its Chat and Work tabs into one conversation that steps up from Instant to higher reasoning when needed, and ChatGPT and Codex now share one usage allowance on Plus, Pro and Business (text chats on Instant stay unlimited); Codex remains a separate experience in the desktop app",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Video",
+      "title": "Kling 4.5 Preview arrives for Kling subscribers: up to 45-second videos in one pass with multilingual dialogue and lip sync, plus MCP and CLI support and API access for select enterprise customers and developers; subscribers save up to 50% during launch week",
+      "url": "https://x.com/Kling_ai/status/2132491106470564172"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Design",
+      "title": "Claude Design is now built into Claude: start a design from any chat and keep going in the same conversation; Anthropic closed the separate claude.ai/design site on December 14",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Agents",
+      "title": "Google introduces the new Gemini agent, a free proactive assistant in one continuous conversation that flags urgent email, coordinates your calendar, compares prices and calls businesses; rolling out in the Agent tab in the US, Canada, Australia and South Korea, with new agentic Gemini Live features globally in 70+ languages",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "LLM",
+      "title": "MiniMax M4 Highspeed is live on the open API: same M4 model at 200+ tokens/sec (2-3x faster output), priced at $1.60 per 1M input and $6.20 per 1M output tokens",
+      "url": "https://x.com/MiniMax_AI/status/2132492682094133596"
+    },
     {
       "date": "2026-12-14",
       "tag": "Open model",
