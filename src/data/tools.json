@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -183,8 +183,8 @@
           "description": "Google's AI Studio Build mode: prompt-to-app full-stack web and Android apps powered by Gemini.",
           "pricing": "freemium",
           "bestFor": "Gemini-powered apps with Firebase/Google Cloud",
-          "pricingNote": "Free to use in AI Studio; paid Gemini API/Cloud usage for higher limits and deployment",
-          "verifiedSource": "https://ai.google.dev/gemini-api/docs/pricing"
+          "pricingNote": "Free to use in AI Studio; eligible accounts can publish up to 10 apps to Cloud Run at no cost; paid Gemini API/Cloud usage for higher limits",
+          "verifiedSource": "https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/"
         }
       ]
     },
@@ -750,9 +750,57 @@
   "releases": [
     {
       "date": "2026-12-15",
+      "tag": "Coding agent",
+      "title": "GitHub Copilot Day: Copilot's cloud sandboxes get a file browser, terminal, port forwarding and Tailscale access (generally available), and Copilot can now use computer use in cloud sessions to run, test and debug apps with the sandbox's desktop and browser, sharing screenshots and videos. Agent Merge in the cloud now also fixes human and Copilot review comments and code scanning alerts and can be switched on for every pull request, automations can be copied or shared by link, and GitHub Noodles, a shared workspace for humans and coding agents, is in technical preview by invitation",
+      "url": "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Coding agent",
+      "title": "Copilot code review makes Adaptive effort (Copilot picks the review depth per pull request), Max effort and Secret Protection AI Scan generally available, and automatic reviews at Adaptive effort cost 30% less from December 15 through December 31, 2026 (Pacific time). Settings saved during the preview now apply even where preview features were off, so reviews may use more AI credits",
+      "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Coding agent",
+      "title": "Claude Code adds voice conversations on web and desktop: select Talk to Claude in a cloud or local session and Claude Code keeps working and reports back, in beta on Pro, Max, Ultra and Team plans. SSH sessions in Claude Desktop's Code tab, for running Claude Code on a remote machine you manage, are now generally available, and MCP events (Claude Code reacting to events from MCP servers) are in beta",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "App builder",
+      "title": "Google AI Studio lets eligible Google Cloud Starter Tier accounts publish up to 10 live apps to Cloud Run at no cost with no billing account (up from 2), adds a built-in Firestore database viewer to inspect and edit live data in the Build workspace, and adds automatic analytics for published apps (visits, referrers, error rates, devices and countries)",
+      "url": "https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Coding agent",
+      "title": "Sakana AI releases Sakana Code, an open-source coding agent (core engine and CLI under Apache 2.0) as a macOS desktop app and a CLI for macOS and Linux, with Fugu Max v2, its new orchestration model that routes each step to the best-suited model, as the default; Fugu Max v2 is also on Sakana's API at $1.00 input / $4.50 output / $0.10 cached per 1M tokens",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Voice",
+      "title": "Google DeepMind releases Lyria 4, a music model built for co-production: it plans songs before generating, builds around your own instrumental recordings, and edits single sections, lyrics or instrument stems across turns. It's generally available on the Gemini API paid tier at $0.10 per request (each edit turn included) with 48 kHz stereo full-length songs, and rolling out in Google Flow Music, AI Studio and the Gemini app for eligible Google AI Ultra subscribers",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Voice",
+      "title": "ElevenLabs launches Eleven Dubbing v2.5, which keeps the original speaker's emotion and performance across 90+ languages and, ElevenLabs says, is the first dubbing model that can sing: full-mix audio in, localized vocals out with no stem separation. ElevenLabs reports 60% lower word error rate and 51% less source-accent leakage than Dubbing v2; available in ElevenCreative, ElevenAPI and ElevenMusic",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+    },
+    {
+      "date": "2026-12-15",
       "tag": "Video",
       "title": "PixVerse V7 launches: up to 60-second videos in a single generation with native audio, up to 2K output, camera moves, cuts and dialogue timed to 0.1s, and realistic, anime, illustration and collage styles in one model; PixVerse says it was the anonymous 'Kung Fu Santa' model that hit #1 for text-to-video on Artificial Analysis. Paid plans include free V7 generations",
       "url": "https://x.com/PixVerse/status/2132648926906097676"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "App builder",
+      "title": "Grok Bot can now build and publish web apps from your chat: your Bot hands the build to a Grok Build Cloud Agent, which handles hosting, a database and sign-in, with a Publish card, an App secrets card and an Apps section in the Library; routines' cloud agents can update and republish existing apps (Grok Bot 1.11.3)",
+      "url": "https://grok.com/product/bot/changelog"
     },
     {
       "date": "2026-12-14",
@@ -825,6 +873,12 @@
       "tag": "LLM",
       "title": "Gemini API announces prompt caching and pricing changes for all Gemini 4 models, effective January 12, 2027: cache writes will cost 1.25x your service tier's base input rate, and in exchange caching gets more predictable with a default minimum 5-minute TTL for the 95% cached-read discount (0.05x). You can opt out of cache writes ahead of time",
       "url": "https://ai.google.dev/gemini-api/docs/caching"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "Agents",
+      "title": "Perplexity adds a browser tool to its Agent API: add {\"type\": \"browser\"} to tools and the model gets a Chromium browser in a container Perplexity starts for your request, so it can open pages, read them, click, type, take screenshots and download files to reach pages that search and fetch can't; each browser call is recorded as an mcp_call item",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
     },
     {
       "date": "2026-12-10",
