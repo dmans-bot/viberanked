@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -81,11 +81,11 @@
           "slug": "cline",
           "name": "Cline",
           "url": "https://cline.bot",
-          "description": "Open-source autonomous coding agent for VS Code.",
+          "description": "Open-source autonomous coding agent for VS Code, JetBrains, the CLI and desktop (the Cline team joined Replit in December 2026).",
           "pricing": "free",
           "bestFor": "Bring-your-own-key, open-source fans",
-          "pricingNote": "Free and open source; pay only for model inference (or bring your own key)",
-          "verifiedSource": "https://cline.bot/pricing"
+          "pricingNote": "Free and open source (Apache 2.0); bring your own model provider or run local models. Cline accounts closed to new sign-ups Dec 16, 2026; Cline credits and ClinePass end Jan 15, 2027",
+          "verifiedSource": "https://docs.cline.bot/joining-replit"
         },
         {
           "rank": 8,
@@ -748,6 +748,54 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-17",
+      "tag": "Coding agent",
+      "title": "Cohere launches North Code, a secure AI coding platform for enterprises: coding agents that build, review and maintain code, an optional security review on every pull request powered by Cohere's own cyber-capable model, model choice from any provider, and central governance of models, tools, MCP servers and per-person budgets. Available today for enterprise deployments on dedicated Cohere infrastructure, with on-premises planned for 2027",
+      "url": "https://cohere.com/blog/introducing-north-code"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Coding agent",
+      "title": "Replit acquires Cline, its largest acquisition to date, and the Cline team joins Replit. Cline stays open source (Apache 2.0) and its VS Code, JetBrains, CLI and desktop apps keep working with your own model provider, but Cline accounts are winding down: new sign-ups and credit/ClinePass purchases stopped December 16, Cline Cloud tasks are deprecated, and Cline credits and ClinePass end January 15, 2027",
+      "url": "https://replit.com/news/replit-acquires-cline"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Video",
+      "title": "Meta releases Muse Video 2 and Muse Image 2. Muse Video 2 makes 4 to 30 second clips with synchronized sound at 720p in six aspect ratios from text plus image, video and audio references, and can extend and edit existing video; Muse Image 2 improves realism, infographics and character consistency with scoped edits. In the Muse app and on the Meta Model API ($0.08 per second of video, $0.01 per image), usable from Muse Code or any coding agent, and live on partners including Runway",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Voice",
+      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversation. Live Duplex 1 is Google's first full-duplex model that can see, listen and talk at the same time (debuting #1 on the Artificial Analysis Speech-to-Speech Index); Live 1 upgrades the production voice-agent model for 70+ languages and 2,000+ voices with caching and 88.0% on Tau-Bench 3.0 Voice. Both are in Google AI Studio and the Live Interactions API today",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Coding agent",
+      "title": "Grok Build enterprise update: cloud agents can now run on their own Windows VMs (beta) to build and test .NET and Windows desktop apps, environments can be declared as code in .cursor/environment.json with incremental builds up to 7x faster, HTTP secrets keep real credentials off agent VMs, plus a Project API, agentic settings and custom RBAC roles, on all paid plans",
+      "url": "https://grok.com/news/grok-build-enterprise-updates"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Coding agent",
+      "title": "Replit Cloud Agents can now review GitHub pull requests, including ones written outside Replit: Replit Code Review posts findings inline on GitHub, and with PR Watch the agent that opened a PR can fix flagged issues and push a new commit. Replit reports 94% precision and 65% high-severity recall on ReviewBench, under two minutes per review. Available on Replit Enterprise",
+      "url": "https://replit.com/blog/cloud-agents-code-review"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Coding agent",
+      "title": "GitHub Copilot is now generally available in Xcode's built-in coding assistant with Xcode 27.3, no beta required: agentic coding across files on all Copilot plans (set it up under Xcode > Settings > Intelligence); the separate Copilot for Xcode extension remains available",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Open model",
+      "title": "Perplexity releases Hydra 1 Flash, an open-weight research model trained with multi-agent reinforcement learning to research the live web alone or as a team, ranking #1 among open-weight models on Vals AI's Legal Research Bench v2, and open-sources the Hydra harness and CLI. It's also on Perplexity's Agent and Orchestrator APIs with a 1M-token context at $0.15 / $0.50 per 1M input/output tokens",
+      "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+    },
     {
       "date": "2026-12-15",
       "tag": "Coding agent",

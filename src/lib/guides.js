@@ -161,7 +161,7 @@ const REQUESTED_GUIDES = [
     category: 'ai-coding-agents',
     picks: ['cline', 'aider'],
     quotes: [
-      'Free and open source; pay only for model inference (or bring your own key)',
+      'Free and open source (Apache 2.0); bring your own model provider or run local models',
       'Free and open source; bring your own model API keys',
     ],
   },
