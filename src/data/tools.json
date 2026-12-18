@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -124,7 +124,7 @@
           "slug": "lovable",
           "name": "Lovable",
           "url": "https://lovable.dev",
-          "description": "Build full-stack web apps by chatting with AI.",
+          "description": "Build full-stack web apps and native iOS/Android mobile apps by chatting with AI.",
           "pricing": "freemium",
           "bestFor": "Non-devs shipping polished MVPs fast",
           "pricingNote": "Free plan (5 daily credits, up to 30/month); Pro from $25/mo",
@@ -443,10 +443,10 @@
           "slug": "hume-ai",
           "name": "Hume AI",
           "url": "https://www.hume.ai",
-          "description": "Emotionally expressive voice AI.",
+          "description": "Audio-native decision model and voice-AI evaluation platform (Hume retired its Octave TTS and EVI speech-to-speech APIs in November 2026).",
           "pricing": "freemium",
-          "bestFor": "Expressive, empathetic voice",
-          "pricingNote": "Free tier + paid plans",
+          "bestFor": "Evaluating voice agents and scoring audio tone/emotion",
+          "pricingNote": "Free tier (500K free tokens) + paid plans; Octave TTS and EVI APIs retired Nov 13, 2026",
           "verifiedSource": "https://www.hume.ai"
         }
       ]
@@ -750,9 +750,75 @@
   "releases": [
     {
       "date": "2026-12-17",
+      "tag": "Open model",
+      "title": "Mistral and NVIDIA release previews of Mistral 5 Nano and Mistral 5 Flash (the \"NemoChonks\"), open-weight MoE models under the Mistral Ecosystem Open-Weight 5 license (modified MIT). Nano (95B total / 7B active, runs on a single Hopper GPU) is $0.105 / $0.30 per 1M input/output tokens ($0.0125 cached); Flash (422B / 24B active, 40.4 on the Artificial Analysis Intelligence Index) is $0.21 / $0.60 per 1M ($0.025 cached). Available on Hugging Face, OpenRouter, Mistral API and paid Mistral Vibe plans",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "App builder",
+      "title": "Lovable now builds native iOS and Android apps (Expo + React Native) from a prompt or alongside existing web apps sharing the same Lovable Cloud backend (beta). Includes cloud iPhone/Android device previews (10 free credits/week), QR/TestFlight install on your phone, guideline checks and App Store Connect / Play Console packaging; included on all plans (first mobile app prompt free up to 20 credits through Dec 31, 2026)",
+      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Coding agent",
+      "title": "Perplexity launches Perplexity for Engineering, a multi-model coding agent in the Mac app and Perplexity CLI running on its rebuilt Code Mode harness. Switch frontier models from different providers mid-task without losing context (or pair models to write and review), connect local laptops, remote SSH workstations/GPUs and Perplexity cloud so work continues after closing your laptop, and run persistent Teammates",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Voice",
+      "title": "Meta opens Muse Realtime Voice, the speech-to-speech model behind Muse, to developers on the Meta Model API (and LiveKit and Pipecat). Supports asynchronous delegation to Muse text models or your own agent while keeping the conversation going, 200+ preset voices, 70+ languages (11 verified), and scores 87 on the Artificial Analysis Speech-to-Speech Index at $1.41/hr of input audio",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Voice",
+      "title": "Thinking Machines Lab opens Inkling Interaction, its real-time full-duplex voice, video and screen-sharing model, to public testing in its playground, with an Interaction API preview for design partners and a developer waitlist. The always-on model decides when to interject or stay quiet and forks parallel streams for agentic tasks while staying in the conversation",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Coding agent",
+      "title": "Raycast launches Raycast Agents, a standalone Mac app for long-running coding and computer tasks that connects to your existing Claude or ChatGPT subscription (free for individuals, no Raycast Pro required). Includes git worktrees, diff review, terminal, browser and computer use, screen awareness, model switching, Raycast MCP integration and early-access shared team projects",
+      "url": "https://www.raycast.com/blog/introducing-raycast-agents"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Video",
+      "title": "ElevenLabs launches Eleven Lipsync, its first video-and-audio-to-video lip sync model that matches active speakers’ mouths to dubbed or new audio tracks while leaving listeners untouched. Available today in ElevenAPI, ElevenCreative and ElevenLabs hosted MCP, pairing with Eleven Dubbing v2.5 for video localization",
+      "url": "https://elevenlabs.io/blog/eleven-lipsync"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Dev infra",
+      "title": "Cloudflare launches full-run Agent tracing for Workers, capturing every model call, tool call, prompt, response and token spent across multi-step runs and restarts in one trace waterfall and session replay in the Agents dashboard (or via cf sql query and the SQL API). Works with Pi, Vercel AI SDK, Flue v3 and custom harnesses, with OpenTelemetry GenAI export",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-17-agent-tracing/"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Voice",
+      "title": "Anthropic rolls out Claude quick write in beta on Claude Desktop (Mac, Windows, Linux) to dictate or draft/edit text by voice in almost any app (Free, Pro, Max, Ultra), adds task execution in voice mode (Pro, Max, Ultra, Team) and mobile Live Translate in beta (Pro, Max, Ultra), and expands dictation to 60 languages and voice mode to 50",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Dev tools",
+      "title": "Vercel Workflow SDK adds an opt-in QuickJS runtime that snapshots and restores run state to lift the 25,000-event-per-run cap for long-running agents and chat sessions; separately, Vercel AI Gateway launches Audited ZDR routing to providers with published independent zero-data-retention audits (starting with Baseten and Modal)",
+      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+    },
+    {
+      "date": "2026-12-17",
       "tag": "Coding agent",
       "title": "Cohere launches North Code, a secure AI coding platform for enterprises: coding agents that build, review and maintain code, an optional security review on every pull request powered by Cohere's own cyber-capable model, model choice from any provider, and central governance of models, tools, MCP servers and per-person budgets. Available today for enterprise deployments on dedicated Cohere infrastructure, with on-premises planned for 2027",
       "url": "https://cohere.com/blog/introducing-north-code"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Agents",
+      "title": "Vercel AI SDK releases HarnessAgent v2 with native durable execution (recovering from crashes across processes on Vercel, Postgres or local), multitenancy, MCP server configuration, built-in tool approval policies, browser support and adapters for Claude Code, Codex, fx, OpenCode, Pi and ToolLoopAgent",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution"
     },
     {
       "date": "2026-12-16",
