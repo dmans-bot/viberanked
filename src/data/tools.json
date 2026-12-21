@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -73,7 +73,7 @@
           "description": "Google's agent-first development platform.",
           "pricing": "freemium",
           "bestFor": "Trying Gemini models in an agent-first IDE",
-          "pricingNote": "Free individual plan; higher limits with Google AI Pro/Ultra",
+          "pricingNote": "Free individual plan (includes Gemini Helium & Remote Agents); Google AI Pro $19.99/mo or Ultra for higher limits",
           "verifiedSource": "https://antigravity.google/pricing"
         },
         {
@@ -748,6 +748,60 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-21",
+      "tag": "Video",
+      "title": "ByteDance opens public API access to Seedance 2.6 (Dreamina-Seedance-2.6) internationally on BytePlus ModelArk (and on Volcano Engine Ark and Runway Dev): generates 4–30 second videos at 720p, 1080p or native 4K (MP4/MOV) with omni-reference assets (up to 50 references) and optional audio. Drops 480p and draft mode, with Seedance 2.6 Flash API coming soon",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "LLM",
+      "title": "Google launches Gemini Helium, its fast midrange model for high-volume workloads, coding and parallel subagents: matches Gemini Hydrogen's top intelligence while using 40%+ fewer output tokens (cutting live coding costs 20–30%, up to 2x faster turns at xhigh, 55 on Artificial Analysis Intelligence Index v5.1, 52.0% on AutomationBench v1.5). Priced at $1.50 / $7.50 per 1M input/output tokens with a 1M context window; live in Gemini API, Google AI Studio, Google Antigravity, Gemini app and AI Mode in Search",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Voice",
+      "title": "OpenAI launches GPT-Live-1.2, a full-duplex voice model with live video and screen-sharing input that listens, speaks and sees at the same time. Default in ChatGPT Voice Mode for Plus/Pro/Business/Enterprise (GPT-Live-1.2 Quip for Free/Go) and powers voice in Codex; live in the OpenAI API over WebRTC at $0.05/min active audio, $0.07/min with video and $0.02/min standby, with 40+ voices",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Open model",
+      "title": "Meta releases Muse Glimmer 1.5, a 30B dense multimodal open-weight model under Apache 2.0 built to run locally on a Mac or PC with a single consumer GPU (with open-source muse-inference plus llama.cpp, ExecuTorch, vLLM and SGLang support). Scores 74.1 on DeepSWE v1.1, 34.9 on Terminal-Bench 4.1-AA and 32.1 on OSWorld v2.1; available on dev.meta.ai, Hugging Face and Vercel AI Gateway",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Open model",
+      "title": "NVIDIA releases Nemotron-Labs Cascade-3-30B-A3B, an open 30B MoE (3B active) agentic coding model under OpenMDW 1.1 trained across nearly 1M SWE, terminal, frontend, cybersecurity and 3D environments with Cascade RL. Scores 85.3 on Terminal Bench 2.1, 75.7 on SWE Verified and 79.2 on SWE Pro V2 (Hard)",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Coding agent",
+      "title": "Google opens Antigravity Remote Agents (cloud-hosted agent sessions that keep running when your laptop is closed) to all individual plans including Free, alongside Gemini Helium rollout, keyboard-driven split-view parallel agent triage (`agy agentview`) in the CLI, and shared local `agy server` sessions",
+      "url": "https://antigravity.google/docs/remote-agents/"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Dev tools",
+      "title": "Google Cloud open-sources SpannerCG (Spanner Code Graph), a code-graph indexer and MCP tool that gives coding agents like Claude Code, Google Antigravity and OpenAI Codex deterministic codebase navigation and impact analysis—cutting agent token usage by up to 50% and tool calls by up to 65% in large multi-file repos",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Dev infra",
+      "title": "Vercel splits Token Pass into two monthly tiers on Hobby and Pro: $5/mo for up to $100 in featured open-weight model usage (Kimi K3.1 Pro, GLM 5.3 Flash, Ergo 1.0, DeepSeek V4.1 Flash 1214; capped at 20% per 5-hour window) and Token Pass Plus at $20/mo for up to $200 with no 5-hour cap, all with Zero Data Retention over AI Gateway",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Agents",
+      "title": "Capy launches Capy Swarms (`/swarm`) and Captain Goals (`/goal`), letting a persistent coordinator spin up hundreds of isolated cloud VMs concurrently with deterministic spend, VM memory and model limits—proven pre-launch by auditing 325 open-source repos across 104,397 agent sessions",
+      "url": "https://capy.ai/blog/introducing-capy-swarms"
+    },
     {
       "date": "2026-12-17",
       "tag": "Open model",
