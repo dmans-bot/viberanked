@@ -178,8 +178,11 @@ const REQUESTED_GUIDES = [
     headline: 'Best AI App Builder for Mobile Apps',
     question: 'What is the best AI app builder for mobile apps?',
     category: 'app-builders',
-    picks: ['google-ai-studio'],
-    quotes: ['prompt-to-app full-stack web and Android apps'],
+    picks: ['lovable', 'google-ai-studio'],
+    quotes: [
+      'Build full-stack web apps and native iOS/Android mobile apps by chatting with AI',
+      'prompt-to-app full-stack web and Android apps',
+    ],
   },
   {
     slug: 'ai-image-generator-for-logos',
@@ -231,6 +234,43 @@ const REQUESTED_GUIDES = [
     quotes: [
       'The best LLM API for coding and agentic apps is the Anthropic API (Claude)',
       'Coding and agentic workloads',
+    ],
+  },
+  {
+    slug: 'ai-video-generator-with-audio',
+    headline: 'Best AI Video Generator with Audio',
+    question: 'What is the best AI video generator with audio?',
+    category: 'video-gen',
+    picks: ['google-veo-flow', 'pixverse'],
+    quotes: [
+      'The best AI video generator right now is Google Veo in Flow, which makes cinematic clips with native audio and now includes free daily credits.',
+      'Cinematic clips with native audio',
+      'PixVerse V7 makes up to 60-second clips in one generation with native audio',
+      'Long single-take clips with precise timing and native audio',
+    ],
+  },
+  {
+    slug: 'coding-agent-for-the-terminal',
+    headline: 'Best AI Coding Agent for the Terminal',
+    question: 'What is the best AI coding agent for the terminal?',
+    category: 'ai-coding-agents',
+    picks: ['claude-code', 'aider'],
+    quotes: [
+      'Pick Claude Code for large refactors and long-running terminal tasks',
+      "Anthropic's agentic coding tool for the terminal and IDE",
+      'Open-source AI pair programming in your terminal',
+      'Git-native terminal workflows',
+    ],
+  },
+  {
+    slug: 'ai-backend-for-vibe-coding',
+    headline: 'Best AI Backend for Vibe Coding',
+    question: 'What is the best backend for vibe coding?',
+    category: 'deployment-backend',
+    picks: ['supabase'],
+    quotes: [
+      'the best default backend is Supabase: Postgres, auth, storage and realtime with a free plan',
+      'Default backend for vibe-coded apps',
     ],
   },
 ];

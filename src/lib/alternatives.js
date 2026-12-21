@@ -10,7 +10,8 @@ import { comparisonsForTool } from './comparisons.js';
 //
 // Chosen as the highest-intent "alternatives" queries that already exist here:
 // the eight named in the brief, plus GitHub Copilot, OpenAI Codex, Runway, and
-// Vercel. Bolt.new keeps its tools.json slug (bolt-new).
+// Vercel. Bolt.new keeps its tools.json slug (bolt-new). Cline, Hume AI, Veo,
+// and Kling use their tools.json slugs (cline, hume-ai, google-veo-flow, kling-ai).
 const REQUESTED_SLUGS = [
   'cursor',
   'lovable',
@@ -24,6 +25,10 @@ const REQUESTED_SLUGS = [
   'openai-codex',
   'runway',
   'vercel',
+  'cline',
+  'hume-ai',
+  'google-veo-flow',
+  'kling-ai',
 ];
 
 const MIN_ALTERNATIVES = 4;
