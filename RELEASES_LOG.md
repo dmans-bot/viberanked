@@ -1036,3 +1036,26 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns or renames among listed tools in this window. Kling AI's `tools.json` listing does not mention the Dec 14 launch-week promo, so no stale discount text to clean up. Upcoming: FLUX 3.1 Video discount ends Dec 23; Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-22 (daily release scan, covering Dec 21–22)
+
+### Releases feed
+- **Added:** Moonshot AI Kimi K3.2 Flash (2026-12-22) — **notable model launch**: first Flash model built for speed and cost efficiency, 1M context, native image/video inputs; live in Kimi Work/Code/app today, API ($0.30/$1.20 per 1M in/out, $0.006 cached) and open weights coming in the next few weeks. Official: [Kimi blog](https://www.kimi.ai/blog/kimi-k3-2-flash).
+- **Added:** Anthropic Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21) — **major flagship model launch**: same pricing as 5.5 (Opus $4/$20, Sonnet $2/$10 per 1M tokens); Opus 5.6 hits 57.6% on FrontierCode 2.0 Main (Sonnet 5.6 52.1%) and 73.0% on Terminal-Bench 4.1 (Sonnet 5.6 67.9%); Sonnet 5.6 is the new Free-plan default on claude.ai; live across Claude apps, Claude Code (v2.1.354 default), Claude Duet, GitHub Copilot, AWS, Google Cloud and Microsoft Foundry, plus Claude 3D Builds and up to 2x holiday usage limits through Jan 3. Official: [Anthropic news](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6), [changelog](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6).
+- **Added:** OpenAI Voyager + GPT-Ada (2026-12-21) — **major early-access frontier program**: select companies/researchers get access to in-development frontier models starting with GPT-Ada for multi-step, multi-agent software engineering (Codex, OpenAI API, GitHub Copilot private preview). Official: [OpenAI](https://openai.com/index/voyager/).
+- **Added:** OpenAI GPT-6.2 Cyber (2026-12-21): autonomous cybersecurity model for finding exploits, writing patches and red-teaming fixes without source code; rolling out to Daybreak Red (incl. Amazon Bedrock) alongside expanded Daybreak Blue access. Official: [OpenAI](https://openai.com/index/introducing-gpt-6-2-cyber/).
+- **Added:** Mistral Voxtral 3.1 (2026-12-21): four audio models in public preview on Mistral API/AI Studio — Mini Transcribe 3.1 ($0.0035/min), Small Transcribe 3.1 ($0.004/min), sub-500ms Realtime 3.1 ($0.008/min) and Mini TTS 3.1 ($13/1M chars, 39 languages, 43 voices, cloning). Official: [Mistral release notes](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family).
+- **Added:** Luma Labs Luma Build (2026-12-21): agentic creative app store inside Luma to describe, remix and share custom canvas tools in plain language. Official: [Luma](https://lumalabs.ai/news/introducing-luma-build).
+- **Added:** OpenRouter `:tee` encrypted inference (2026-12-21): hardware-isolated TEE routing via `:tee` slug or `provider.tee: true` with continuous attestation and no OpenRouter surcharge. Official: [OpenRouter blog](https://openrouter.ai/blog/announcements/tee-encrypted-inference/).
+
+### Ranking slots
+- No ranking slot additions or swaps today. Video is full (7 tools); App Builders still has an open 7th slot.
+
+### Listing fixes
+- **Updated:** Anthropic API (LLM APIs #1). Updated `pricingNote` example from Sonnet 5.5 to Sonnet 5.6 ($2/$10) and Opus 5.6 ($4/$20 per MTok in/out), verified on [Anthropic docs](https://platform.claude.com/docs/en/models/opus-5-6/overview.md).
+
+### Scanned but not added
+- Claude Opus 5.6 / Sonnet 5.6 availability on GitHub Copilot, Replit, Perplexity, Netlify, Devin (Dec 21, distribution). Claude Code v2.1.354 default switch (folded into Opus/Sonnet 5.6 entry). Anthropic 14-day AI R&D speed limit pilot, updated Claude Constitution v2, and alignment reports (Dec 21, policy/safety research). OpenAI GPT-6.3 Astra Fast mode +48% throughput on API (Dec 21, performance update). OpenAI ChatGPT Dots on Apple Watch/Mac menu bar (Dec 18, personal consumer assistant). Tencent Hunyuan Hy4.1 Flash beta (Dec 22, China-only/no English official source page verified). Stencil Labs Tern 1.0 MIT Rust terminal (Dec 20, niche terminal). Netlify Edge Functions on Unikraft MicroVMs (reposted on X Dec 21, original blog Sept 29, 2026). Devin holiday $1,000 credits promo (Dec 21, promo).
+
+### Shutdown / rename watch
+- No new shutdowns or renames among listed tools in this window. Upcoming: FLUX 3.1 Video discount ends Dec 23; Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.

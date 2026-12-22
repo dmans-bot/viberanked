@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -467,7 +467,7 @@
           "description": "Claude models via the Claude Platform.",
           "pricing": "paid",
           "bestFor": "Coding and agentic workloads",
-          "pricingNote": "Pay-as-you-go per token (e.g. Sonnet 5.5 $2/$10 per MTok in/out)",
+          "pricingNote": "Pay-as-you-go per token (e.g. Sonnet 5.6 $2/$10, Opus 5.6 $4/$20 per MTok in/out)",
           "verifiedSource": "https://claude.com/platform/api"
         },
         {
@@ -748,6 +748,48 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-22",
+      "tag": "LLM",
+      "title": "Moonshot AI launches Kimi K3.2 Flash, its first Flash model built for speed and cost efficiency with a 1M context window and native image and video inputs. Rolling out across Kimi Work, Kimi Code, Kimi.ai and the Kimi app today, with API access ($0.30 / $1.20 per 1M input/output tokens, $0.006 cached input) and open model weights arriving in the coming weeks",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LLM",
+      "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 at the same per-token prices as 5.5 (Opus $4/$20, Sonnet $2/$10 per 1M input/output tokens), with major gains in agentic coding (57.6% and 52.1% on FrontierCode 2.0 Main; 73.0% and 67.9% on Terminal-Bench 4.1), vision and 3D spatial work. Sonnet 5.6 becomes the new Free-plan default on claude.ai; both roll out in Claude apps, Claude Code (v2.1.354 default), Claude Duet, GitHub Copilot, AWS, Google Cloud and Microsoft Foundry alongside Claude 3D Builds artifacts and up to 2x holiday usage limits on eligible paid plans through Jan 3",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LLM",
+      "title": "OpenAI launches OpenAI Voyager, an early-access program giving select companies and research organizations access to in-development frontier models—starting with GPT-Ada for ambitious multi-step, multi-agent software engineering (such as coordinating ~70 concurrent agents and optimizing GPU kernels). Available to approved customers in Codex, the OpenAI API and partner platforms including a private preview in GitHub Copilot",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "LLM",
+      "title": "OpenAI launches GPT-6.2 Cyber, its strongest autonomous cybersecurity model for finding exploits, writing patches and red-teaming its own fixes even without source code. Rolling out to select Daybreak Red customers (including via Amazon Bedrock), alongside expanded Daybreak Blue access to GPT-6 Astra and GPT-6.1 Sol with fewer refusals for defenders",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "Voice",
+      "title": "Mistral launches the Voxtral 3.1 audio model family in public preview on the Mistral API and AI Studio: Mini Transcribe 3.1 ($0.0035/min) and Small Transcribe 3.1 ($0.004/min) across 54 languages, sub-500ms Mini Transcribe Realtime 3.1 ($0.008/min across 46 languages and dialects), and Mini TTS 3.1 ($13/1M chars across 39 languages, 43 preset voices, voice cloning and realtime streaming)",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "App builder",
+      "title": "Luma Labs launches Luma Build, an agentic creative app store inside Luma where users describe custom tools in plain language and Luma's agents build, remix and share working apps that open directly on the canvas (launching with studio tools like Motion Studio and Blockout Buddy)",
+      "url": "https://lumalabs.ai/news/introducing-luma-build"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "Dev infra",
+      "title": "OpenRouter launches :tee encrypted inference routing: append :tee to a supported model slug (or set provider.tee: true) to route requests exclusively to hardware-isolated Trusted Execution Environments where even the provider's operators cannot read prompts or completions, with continuous attestation verification and no OpenRouter surcharge",
+      "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
+    },
     {
       "date": "2026-12-21",
       "tag": "Video",
