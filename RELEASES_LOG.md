@@ -1059,3 +1059,26 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns or renames among listed tools in this window. Upcoming: FLUX 3.1 Video discount ends Dec 23; Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-24 (daily release scan, covering Dec 22–24)
+
+### Releases feed
+- **Added:** Tencent Hunyuan Hy4.1 Flash open-weight release (2026-12-24) — 220B total / 12B active MoE multimodal model (64B Engram params), 1M context, built-in 0.85B DFly2.1 speculative drafter, Hy4.1 Flash & INT4 weights under Tencent Hy License. Official: [Hugging Face](https://huggingface.co/tencent/Hy4.1-flash).
+- **Added:** OpenAI Agents API beta prebuilt engineering agents (2026-12-23) — three customizable prebuilt agents (CI diagnosis, code review, security review) built on the Codex harness and read-only GitHub tooling. Official: [OpenAI Developers](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis).
+- **Added:** Runway CLI (2026-12-23) — official terminal CLI (`brew install runwayml/tap/runway` / `npm i -g @runwayml/cli`) for the full Runway Dev video/image/audio API, designed for developers and coding agents. Official: [Runway Dev Docs](https://docs.dev.runwayml.com/guides/quickstart).
+- **Added:** Ideogram Canvas (2026-12-23) — node-based infinite creative canvas chaining text, image, 3D and video models into reusable batch workflows. Official: [Ideogram Canvas](https://ideogram.ai/tools/canvas/).
+- **Added:** OpenBMB / ModelBest MiniCPM-o 5.5 API (2026-12-23) — 35B-A3B MoE native full-duplex omnimodal agent model (listen, watch, speak while thinking and calling tools). Official: [OpenBMB GitHub](https://github.com/OpenBMB/MiniCPM-o).
+- **Added:** Zyphra ZONOS3-Small (2026-12-22) — Apache 2.0 61B MoE (3.9B active) unified audio-language model combining controllable TTS, ASR and audio understanding. Official: [Zyphra](https://www.zyphra.com/our-work/zonos3-small).
+- **Added:** Ideogram 4.6 Layerize (2026-12-22) — splits flat designs into clean backgrounds, transparent layers and editable text in app and API ($0.04/image + $0.03/layer, capped at $0.94; ~37s per 2K image). Official: [Ideogram](https://ideogram.ai/models/ideogram-4.6-layerize/).
+
+### Ranking slots
+- No new ranking tools added (video-gen already has 7 verified tools).
+
+### Listing fixes
+- **Updated:** Mistral AI (LLM APIs #7). Updated `pricingNote` to reflect Mistral's Dec 23 Max plan launch ($74.99/mo, 5x Pro usage) alongside Pro ($14.99/mo), Team ($24.99/user/mo), and pay-as-you-go API, verified on [Mistral Pricing](https://mistral.ai/pricing).
+
+### Scanned but not added
+- Z.ai GLM-5.4 (already in releases feed from Nov 23 & Dec 1). Prime Intellect INTELLECT-4 (launched Dec 18–19; Dec 23 was alphaXiv tech report publication). OpenAI ChatGPT & Codex improved sound generation (Dec 24, incremental audio update on X without standalone docs page). OpenAI ChatGPT for Financial Services upgrade & safety case policy update (Dec 22, vertical/policy). Claude mobile widgets update (Dec 23, consumer mobile feature). Replit Desktop import from Claude Code/Codex & Claude Artifacts 1-click import (Dec 22–23, minor UX imports). Mistral Discovery open science research team (Dec 22, research org announcement).
+
+### Shutdown / rename watch
+- No new shutdowns or renames among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.

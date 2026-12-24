@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -533,7 +533,7 @@
           "description": "Open and commercial models from Mistral.",
           "pricing": "freemium",
           "bestFor": "European hosting and open weights",
-          "pricingNote": "Free plan (Le Chat/Vibe); Pro and pay-as-you-go API",
+          "pricingNote": "Free plan (Vibe); Pro $14.99/mo, Max $74.99/mo (5x Pro usage), Team $24.99/user/mo, and pay-as-you-go API",
           "verifiedSource": "https://mistral.ai/pricing"
         },
         {
@@ -748,6 +748,48 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-24",
+      "tag": "Open model",
+      "title": "Tencent Hunyuan open-sources Hy4.1 Flash (and Hy4.1 Flash-INT4), a 220B-total / 12B-active MoE multimodal model (including 64B Engram parameters) with native text and image inputs, a 1M-token context window, hybrid sparse/sliding-window attention, and a built-in 0.85B DFly2.1 speculative drafter for everyday knowledge work, frontend development and computer use. Weights available on Hugging Face, ModelScope and AtomGit under the Tencent Hy License",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Agents",
+      "title": "OpenAI adds three customizable prebuilt engineering agents to the Agents API beta—for CI diagnosis, code review and security review—built on OpenAI's internal Codex-harness prompts, skills and read-only GitHub tooling so teams can investigate failed GitHub Actions runs and automate repository reviews out of the box",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Dev tools",
+      "title": "Runway launches the Runway CLI (brew install runwayml/tap/runway or npm i -g @runwayml/cli), bringing the full Runway Dev API for video, image and audio generation to the terminal so developers and coding agents can generate media directly from the command line",
+      "url": "https://docs.dev.runwayml.com/guides/quickstart"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Design",
+      "title": "Ideogram launches Ideogram Canvas, a node-based infinite creative canvas for chaining text, image, 3D and video models—including Ideogram 4.6, Nano Banana 3, ChatGPT Image, Seedream 5.5, Seedance 2.5, Hailuo 3, Kling 4.0, Muse Video 2, Gemini, Claude, GPT, Meshy and Tripo—into reusable workflows with batch reruns",
+      "url": "https://ideogram.ai/tools/canvas/"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Voice",
+      "title": "OpenBMB and ModelBest launch the MiniCPM-o 5.5 API, a 35B-total / 3B-active MoE native full-duplex omnimodal agent model that listens, watches and speaks while thinking and calling tools simultaneously, live on the ModelBest Platform API and playground",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Voice",
+      "title": "Zyphra open-sources ZONOS3-Small under Apache 2.0, a 61B-total / 3.9B-active MoE audio-language model combining controllable text-to-speech (TTS), automatic speech recognition (ASR) and general audio understanding in a single model for voice agents",
+      "url": "https://www.zyphra.com/our-work/zonos3-small"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Design",
+      "title": "Ideogram launches Ideogram 4.6 Layerize in the Ideogram App and API, splitting flat images and ad designs into clean backgrounds, transparent foreground layers and editable text (~37s per 2K image; API priced at $0.04/image plus $0.03 per foreground layer, capped at $0.94)",
+      "url": "https://ideogram.ai/models/ideogram-4.6-layerize/"
+    },
     {
       "date": "2026-12-22",
       "tag": "LLM",
