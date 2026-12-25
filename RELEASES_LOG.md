@@ -1082,3 +1082,22 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns or renames among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-25 (daily release scan, covering Dec 23–25)
+
+### Releases feed
+- **Added:** OpenAI Sound generation in ChatGPT and Codex (2026-12-23) — new dedicated text-to-audio model for sound effects, ambience, instrumental music and scripted speech in stereo for games, videos and animations; live on all paid ChatGPT plans (Go and above). Official: [OpenAI Sound System Card](https://deploymentsafety.openai.com/sound).
+- **Added:** Z.ai GLM-5.4 open-weight release (2026-12-23) — open weights for Z.ai's 754B flagship Loop Transformer model for Generalized Coding, with SGLang, vLLM, TokenSpeed and Transformers support. Official: [Hugging Face](https://huggingface.co/zai-org/GLM-5.4).
+- **Added:** Ant Group (inclusionAI) Agent-Venus (2026-12-23) — open-weight multimodal MoE agent models (125B-A6B and 35B-A3B) for tool use, terminal coding, file operations, browser use and computer use (89.8% MCP-Atlas, 88.8% Terminal-Bench 2.1). Official: [Hugging Face](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B).
+
+### Ranking slots
+- No new ranking tools added (video-gen already has 7 verified tools).
+
+### Listing fixes
+- None needed. Checked Black Forest Labs FLUX listing after Dec 23 FLUX 3.1 Video discount end (no stale promo text present) and Cline listing (Replit acquisition and Jan 15, 2027 wind-down already reflected).
+
+### Scanned but not added
+- Mistral Vibe harness update (Dec 24, Nano 31→42 / Flash 43→47 on Artificial Analysis Coding Agent Index; X post only, GitHub latest is patch v3.2.9 on Dec 23). Luma Build Motion Studio & Blockout Buddy (Dec 23–24, feature additions inside Luma Build already added Dec 21). Tencent Hunyuan Hy 3D 3.6 on OpenRouter (Dec 25, distribution). GitHub Copilot for JetBrains cron automations / MCP elicitation (Dec 24, IDE plugin update). Devin Desktop v3.18.13, Factory Droid v1.42.0, Antigravity CLI v1.6.4, Claude Code v2.1.358, Codex CLI v0.180.0 (Dec 23–25, incremental CLI/IDE patch releases). Striding AI Lento 1.0 (Dec 24, robotics niche).
+
+### Shutdown / rename watch
+- No new shutdowns, renames or pricing changes among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.

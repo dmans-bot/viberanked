@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -753,6 +753,24 @@
       "tag": "Open model",
       "title": "Tencent Hunyuan open-sources Hy4.1 Flash (and Hy4.1 Flash-INT4), a 220B-total / 12B-active MoE multimodal model (including 64B Engram parameters) with native text and image inputs, a 1M-token context window, hybrid sparse/sliding-window attention, and a built-in 0.85B DFly2.1 speculative drafter for everyday knowledge work, frontend development and computer use. Weights available on Hugging Face, ModelScope and AtomGit under the Tencent Hy License",
       "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Voice",
+      "title": "OpenAI launches high-fidelity sound generation in ChatGPT and Codex, powered by a new dedicated text-to-audio model that generates and layers sound effects, ambience, instrumental music and scripted speech in stereo for games, videos and animations; rolling out on all paid ChatGPT plans starting with Go and above",
+      "url": "https://deploymentsafety.openai.com/sound"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Open model",
+      "title": "Z.ai open-weights GLM-5.4 on Hugging Face, releasing weights for its 754B flagship Loop Transformer model built for Generalized Coding with day-one deployment support across SGLang, vLLM, TokenSpeed and Transformers",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Open model",
+      "title": "Ant Group (inclusionAI) open-sources Agent-Venus (125B-A6B and 35B-A3B), a family of multimodal MoE agent models for tool use, skill following, terminal coding, file operations, browser use and computer use; Agent-Venus-125BA6B ranks first on 17 of 20 evaluated agent benchmarks including MCP-Atlas (89.8%) and Terminal-Bench 2.1 (88.8%)",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
     },
     {
       "date": "2026-12-23",
