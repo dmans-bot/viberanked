@@ -749,10 +749,28 @@
   ],
   "releases": [
     {
+      "date": "2026-12-25",
+      "tag": "Open model",
+      "title": "Ant Group (inclusionAI) open-sources Ling-3.3-flash under the MIT license, a native multimodal MoE model with 560B total / 25B active parameters, text, image and video input and a 1M-token context window; it scores 41 on the Artificial Analysis Intelligence Index v5.1.1 (up 11 points from Ling-3.2-flash at the same size) and lifts AutomationBench-AA from 64.4 to 78.7. Weights on Hugging Face and ModelScope",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "Dev tools",
+      "title": "Dify 1.21.1 ships an official Dify plugin for Claude Code and Codex (beta) that installs the difyctl CLI so a local coding-agent session can build, test and publish Dify workflow and chatflow apps from plain-language requests, plus per-agent read-only or read-write MCP access controls and Point and Talk canvas editing",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1"
+    },
+    {
       "date": "2026-12-24",
       "tag": "Open model",
       "title": "Tencent Hunyuan open-sources Hy4.1 Flash (and Hy4.1 Flash-INT4), a 220B-total / 12B-active MoE multimodal model (including 64B Engram parameters) with native text and image inputs, a 1M-token context window, hybrid sparse/sliding-window attention, and a built-in 0.85B DFly2.1 speculative drafter for everyday knowledge work, frontend development and computer use. Weights available on Hugging Face, ModelScope and AtomGit under the Tencent Hy License",
       "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Coding agent",
+      "title": "Ant Group (inclusionAI) releases Ling-Harness v1.0.0, an MIT-licensed open-source terminal coding agent built for long-horizon, hours-long jobs that reads, edits, runs commands and manages sessions on your behalf",
+      "url": "https://github.com/inclusionAI/Ling-Harness"
     },
     {
       "date": "2026-12-23",

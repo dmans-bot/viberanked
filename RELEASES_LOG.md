@@ -1101,3 +1101,22 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns, renames or pricing changes among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-28 (daily release scan, covering Dec 24–28)
+
+### Releases feed
+- **Added:** Ant Group (inclusionAI) Ling-3.3-flash (2026-12-25) — MIT open-weight native multimodal MoE (560B total / 25B active), text/image/video input, 1M context, 41 on AA Intelligence Index v5.1.1 (+11 vs Ling-3.2-flash). Official: [Hugging Face](https://huggingface.co/inclusionAI/Ling-3.3-flash).
+- **Added:** Dify 1.21.1 (2026-12-25) — official Dify plugin for Claude Code and Codex (beta, via difyctl) to build/test/publish Dify apps from a coding agent, plus per-agent MCP access controls. Official: [GitHub release](https://github.com/langgenius/dify/releases/tag/1.21.1), [docs](https://docs.dify.ai/en/cli/claude-code-and-codex-plugin).
+- **Added:** Ant Group (inclusionAI) Ling-Harness v1.0.0 (2026-12-24) — MIT open-source terminal coding agent for long-horizon jobs. Official: [GitHub](https://github.com/inclusionAI/Ling-Harness).
+
+### Ranking slots
+- No new ranking tools added (video-gen already has 7 verified tools).
+
+### Listing fixes
+- None needed. Black Forest Labs FLUX listing carries no promo text (FLUX 3.1 Video discount now 25% off until Jan 6, 2027 per third-party digest). Tencent QClaw shutdown (Dec 24) is not a listed tool.
+
+### Scanned but not added
+- Grok 4.8 switch to a 1.8T looped model (Dec 24 Musk post; beta not yet released). DeepSeek Harness v0.4.0-rc.1 (Dec 26, pre-release). OpenMOSS ETA-RL-27B and Tencent Hypa (Dec 26–28, robotics niche). Nvidia nano-code2video (Dec 26, niche 3D agent). inclusionAI Uni-Merge-Qwen4-35B-A3B (Dec 27, model merge). Agent Sprite Forge 1.1 (Dec 27, small skill pack). Google DeepMind Gemini cryptanalysis safeguards (Dec 27, policy). Fortinet FortiAgent and Baidu Xiaoda beta (enterprise / closed beta). Qwen Code 0.33.1 (Dec 28, patch).
+
+### Shutdown / rename watch
+- No new shutdowns, renames or pricing changes among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
