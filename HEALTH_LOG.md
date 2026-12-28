@@ -560,3 +560,11 @@ Daily automated health check of viberanked.com. Newest entries at the bottom.
 - POST /api/subscribe with invalid email: 400 (as expected)
 - Latest Vercel production deploy (from 1abd933): Ready (GitHub deployment status success)
 - Local main in sync with origin/main; no fixes needed.
+
+## 2026-12-28 15:26 UTC — All healthy
+- Home, /robots.txt, /llms.txt, /sitemap-index.xml: 200
+- All 147 URLs in sitemap-0.xml: 200
+- 391 outbound URLs: 370× 200, 21× 403 (bot-blocking). ElevenLabs affiliate link ...ht68ybbyb6hj returns 200 on GET.
+- POST /api/subscribe with invalid email: 400 (as expected)
+- Latest Vercel production deploy (from 7b15908): Ready (GitHub deployment status success)
+- Local main in sync with origin/main; no fixes needed.
