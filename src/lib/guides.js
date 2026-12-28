@@ -106,7 +106,11 @@ const REQUESTED_GUIDES = [
     question: 'What is the best AI coding agent for Gemini models?',
     category: 'ai-coding-agents',
     picks: ['google-antigravity'],
-    quotes: ['Trying Gemini models in an agent-first IDE'],
+    quotes: [
+      'Trying Gemini models in an agent-first IDE',
+      'The free individual plan includes Gemini Helium and Remote Agents',
+      "Google Antigravity's free individual plan includes Gemini Helium and Remote Agents.",
+    ],
   },
   {
     slug: 'ai-app-builder-for-gemini',
@@ -140,6 +144,7 @@ const REQUESTED_GUIDES = [
     picks: ['claude-code'],
     quotes: [
       "Anthropic's agentic coding tool for the terminal and IDE",
+      'with Claude Sonnet 5.6 and Claude Opus 5.6 on paid plans',
       'Included with Claude Pro',
     ],
   },
@@ -233,7 +238,23 @@ const REQUESTED_GUIDES = [
     picks: ['anthropic-api'],
     quotes: [
       'The best LLM API for coding and agentic apps is the Anthropic API (Claude)',
+      'which currently serves Claude Sonnet 5.6 and Claude Opus 5.6',
       'Coding and agentic workloads',
+      'including Claude Sonnet 5.6 and Claude Opus 5.6',
+    ],
+  },
+  {
+    slug: 'open-weight-llm-api',
+    headline: 'Best Open-Weight LLM API',
+    question: 'What is the best open-weight LLM API?',
+    category: 'llm-apis',
+    picks: ['together-ai', 'mistral-ai'],
+    quotes: [
+      'For open-weight models, use Mistral AI or Together AI.',
+      'Running open-weight models at scale',
+      'European hosting and open weights',
+      'Inference and fine-tuning for open models',
+      'Open and commercial models from Mistral',
     ],
   },
   {
@@ -258,6 +279,7 @@ const REQUESTED_GUIDES = [
     quotes: [
       'Pick Claude Code for large refactors and long-running terminal tasks',
       "Anthropic's agentic coding tool for the terminal and IDE",
+      'with Claude Sonnet 5.6 and Claude Opus 5.6 on paid plans',
       'Open-source AI pair programming in your terminal',
       'Git-native terminal workflows',
     ],

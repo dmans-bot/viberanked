@@ -10,6 +10,6 @@ export default defineConfig({
   build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [sitemap({
     filter: (page) => !page.includes('/404'),
-    serialize(item) { item.lastmod = new Date(data.lastVerified).toISOString(); return item; },
+    serialize(item) { item.lastmod = new Date(data.updated).toISOString(); return item; },
   })],
 });

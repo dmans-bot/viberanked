@@ -51,6 +51,8 @@ const REQUESTED_PAIRS = [
   { a: 'openai-codex', b: 'windsurf', slug: 'openai-codex-vs-devin-desktop' },
   // Lovable vs Base44: polished MVPs vs internal tools with built-in auth and data.
   { a: 'lovable', b: 'base44' },
+  // LLM APIs: Anthropic now lists Sonnet 5.6 / Opus 5.6; OpenAI lists GPT-6.3 Astra.
+  { a: 'anthropic-api', b: 'openai-api' },
 ];
 
 function locate(slug) {

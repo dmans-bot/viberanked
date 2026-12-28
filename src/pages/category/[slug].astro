@@ -29,7 +29,7 @@ const jsonLd = [
 <p class="crumbs mut"><a href="/">Home</a> / {c.name}</p>
 <h1 style="font-size:44px;margin:8px 0 10px">{c.headline}</h1>
 <p class="intro">{c.intro}</p>
-<p class="mut" style="font-size:14px">{c.description} Prices last verified {fmtDate(data.lastVerified)}.</p>
+<p class="mut" style="font-size:14px">{c.description} Listings updated {fmtDate(data.updated)}. Prices last verified {fmtDate(data.lastVerified)}.</p>
 <h2 style="margin-top:32px">{c.name} rankings</h2>
 <ol style="display:grid;gap:12px;margin:16px 0 0;padding:0;list-style:none">{c.tools.map(t=>(
 <li class="card" style="display:flex;gap:16px;align-items:center"><span class="rank" style="font-size:28px" aria-label={`Rank ${t.rank}`}>#{t.rank}</span>
