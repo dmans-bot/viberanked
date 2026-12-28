@@ -12,6 +12,7 @@ import { comparisonsForTool } from './comparisons.js';
 // the eight named in the brief, plus GitHub Copilot, OpenAI Codex, Runway, and
 // Vercel. Bolt.new keeps its tools.json slug (bolt-new). Cline, Hume AI, Veo,
 // and Kling use their tools.json slugs (cline, hume-ai, google-veo-flow, kling-ai).
+// Anthropic API is the LLM APIs #1 listing after Claude Sonnet 5.6 / Opus 5.6.
 const REQUESTED_SLUGS = [
   'cursor',
   'lovable',
@@ -29,6 +30,7 @@ const REQUESTED_SLUGS = [
   'hume-ai',
   'google-veo-flow',
   'kling-ai',
+  'anthropic-api',
 ];
 
 const MIN_ALTERNATIVES = 4;

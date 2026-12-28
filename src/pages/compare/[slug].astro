@@ -55,7 +55,7 @@ const jsonLd = [
 <Base title={cmp.title} description={cmp.description} jsonLd={jsonLd}>
 <p class="crumbs mut"><a href="/">Home</a>{cmp.sameCategory && <> / <a href={`/category/${cmp.categoryA.slug}/`}>{cmp.categoryA.name}</a></>} / {cmp.a.name} vs {cmp.b.name}</p>
 <h1 style="font-size:clamp(32px,5vw,48px);margin:8px 0 10px">{cmp.a.name} vs {cmp.b.name}</h1>
-<p class="intro">{lede} Prices last verified {fmtDate(data.lastVerified)}.</p>
+<p class="intro">{lede} Listings updated {fmtDate(data.updated)}. Prices last verified {fmtDate(data.lastVerified)}.</p>
 <h2 style="margin-top:32px">Rankings and pricing</h2>
 <div class="grid" style="margin-top:16px">
 {sides.map(({ tool, category }) => (
