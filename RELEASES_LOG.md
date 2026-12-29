@@ -1120,3 +1120,23 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns, renames or pricing changes among listed tools. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-29 (daily release scan, covering Dec 27–29)
+
+### Releases feed
+- **Added:** OpenAI Codex Cloud iPhone and iPad app previews (2026-12-28) — live browser previews on ChatGPT Plus, Pro and Business without Xcode setup; building and installing native apps still requires a Mac with Xcode. Official: [OpenAI Help](https://help.openai.com/en/articles/20001545-using-codex-cloud).
+- **Added:** Sand.ai MAGI-2 weights (2026-12-28) — 482B-parameter audio-video model (~27B active), 540p/720p, text, first-frame and reference inputs; MAGI Model Community License requires a separate commercial agreement. Official: [GitHub](https://github.com/SandAI-org/MAGI-2), [Hugging Face](https://huggingface.co/sand-ai/MAGI-2).
+- **Added:** Ant Group (inclusionAI) LLaDA3.0-Live (2026-12-28) — open-source full-duplex Chinese/English speech-to-speech model with interruption handling and delegation to external agents. Official: [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Live).
+- **Added:** FastAPI 0.169.0 (2026-12-27) — built-in FastMCP-powered MCP servers via `app.mcp()`. Official: [GitHub release](https://github.com/fastapi/fastapi/releases/tag/0.169.0), [docs](https://fastapi.tiangolo.com/tutorial/mcp/).
+
+### Ranking slots
+- No new ranking tools added (today's releases are features of, or downloadable models alongside, already well-covered categories).
+
+### Listing fixes
+- **Updated:** Ideogram (Image Generation #4). Official docs and pricing page now show no general free plan: most new accounts start with zero free credits, pay as you go starts at $10, and Plus annual billing is $16/mo (was listed as $15/mo). Changed freemium to paid and noted that some existing accounts and creator badge holders still receive weekly free credits. Official: [Ideogram docs](https://docs.ideogram.ai/plans-and-billing/available-plans), [pricing](https://ideogram.ai/pricing).
+
+### Scanned but not added
+- Kimi K3.2 Flash on the official Kimi API (Dec 28; model already added for Dec 22). Cloudflare Workers gRPC (Dec 28 X post; changelog dated Dec 23, out of window). StepFun Step Code Desktop (reported Dec 28; official release notes show v1.0.0 on Dec 1 and only fixes/performance changes in v1.1.3 on Dec 28). Alibaba HappyShrimp 2.0 and DeepSeek Search API image search (Dec 25, out of window). Google AI Studio deploys from any coding agent (early access, not generally released). Hermes Agent v1.1.2 (Dec 27, labeled a patch release), OpenClaw v2026.12.23, OpenCode v2.7.0, Grok Build 2.0.30, Codex CLI alpha and Vercel AI SDK patches (incremental). Base44 Dec 27–28 updates and Convex dashboard update (minor). Ant Digital DT-OCR-1.0, Meta Stem Fission, Context.dev Tablextract (niche). Context.dev Blood Browser (early release). Reflection Beam quantized checkpoints (optimization). Codex/Antigravity quota resets and OpenCode Go limit increase (temporary). Grok 4.8 rumors (no official launch found).
+
+### Shutdown / rename watch
+- No new shutdowns or renames among listed tools. Ideogram pricing corrected as noted above. PromptLayer's reported closure does not affect a listed tool; Mistral's disclosed Vibe sandbox intrusion is a security incident, not a shutdown or pricing change. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.

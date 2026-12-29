@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -235,9 +235,9 @@
           "name": "Ideogram",
           "url": "https://ideogram.ai",
           "description": "Image generator strong at typography, now with editable SVG vector output.",
-          "pricing": "freemium",
+          "pricing": "paid",
           "bestFor": "Logos, posters and text in images",
-          "pricingNote": "Free plan (30 credits/week); Plus $20/mo ($15/mo billed annually)",
+          "pricingNote": "No free plan for most new accounts; pay as you go from $10; Plus $20/mo ($16/mo billed annually); some existing accounts and creator badge holders get weekly free credits",
           "verifiedSource": "https://docs.ideogram.ai/plans-and-billing/available-plans"
         },
         {
@@ -748,6 +748,30 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-28",
+      "tag": "Coding agent",
+      "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud: on ChatGPT Plus, Pro and Business, users can describe an app from desktop or mobile and interact with a browser preview beside the chat without setting up Xcode; building, signing and installing the native app still requires a Mac with Xcode",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "Video",
+      "title": "Sand.ai releases weights for MAGI-2, a 482B-parameter audio-video generation model (about 27B active per token) that creates synchronized video and sound at 540p or 720p from text, a first-frame image, or image, video and audio references; released under the MAGI Model Community License, which requires a separate agreement for commercial use, and documented inference needs 8 GPUs with about 240 GB of memory each",
+      "url": "https://github.com/SandAI-org/MAGI-2"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "Voice",
+      "title": "Ant Group (inclusionAI) open-sources LLaDA3.0-Live, a full-duplex speech-to-speech model for Chinese and English that listens while speaking, handles interruptions and can delegate tasks to external agents, which users can redirect by voice while they work; its Thinker is a 7.9B MoE with 1.3B active parameters and its Talker streams 24 kHz audio",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "Dev tools",
+      "title": "FastAPI 0.169.0 adds built-in MCP support powered by FastMCP: app.mcp() creates an MCP server inside a FastAPI application so Python functions can be exposed as tools for AI assistants such as Codex and Claude, with optional MCP-specific authentication",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0"
+    },
     {
       "date": "2026-12-25",
       "tag": "Open model",
