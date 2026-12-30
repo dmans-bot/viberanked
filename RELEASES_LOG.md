@@ -1140,3 +1140,22 @@ Running log of feed additions and listing fixes for the weekly CEO report. Newes
 
 ### Shutdown / rename watch
 - No new shutdowns or renames among listed tools. Ideogram pricing corrected as noted above. PromptLayer's reported closure does not affect a listed tool; Mistral's disclosed Vibe sandbox intrusion is a security incident, not a shutdown or pricing change. Upcoming: Lovable 20 free mobile-app credits, Copilot Adaptive code review 30% off, Fish Audio Transcribe 1 retirement, and raven-1 free period end Dec 31; ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.
+
+## 2026-12-30 (daily release scan, covering Dec 28–30)
+
+### Releases feed
+- **Added:** Alibaba Qwen-Image-3.5 (2026-12-30) — image generation and editing on Model Studio, up to 10 reference images, stable across 100+ editing rounds, native transparent RGBA output; international API output $0.012 (1K) / $0.024 (2K) per image. Official: [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5).
+- **Added:** OpenBMB / ModelBest MiniCPM-o 5.5 weights (2026-12-29) — Apache-2.0 weights and deployment guides for the 35B-A3B full-duplex omnimodal agent model; a new open-weights release distinct from the Dec 23 API launch. Official: [GitHub](https://github.com/OpenBMB/MiniCPM-o), [Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5).
+- **Added:** Sand.ai MAGI-2.5 (2026-12-28) — video generation and editing, exclusive to Higgsfield; 4–30 second 1080p clips with optional audio and up to 70 references. Official: [Higgsfield](https://higgsfield.ai/blog/magi-2-5-on-higgsfield).
+
+### Ranking slots
+- No new ranking tools added. Video Generation already has 7 verified tools; PixVerse filled the slot Sora left on Dec 15. Today's releases are models or hosted features in already covered categories.
+
+### Listing fixes
+- None needed. Official pages still match the checked listings for Lovable, Grok Build, GitHub Copilot, Runway, ElevenLabs, Supabase, Mistral AI (Max $74.99/mo) and Cline. The four Dec 31 changes have not yet taken effect, and none of the ranked listings quotes those specific promotions or models.
+
+### Scanned but not added
+- Previously added: Codex Cloud iPhone and iPad previews, MAGI-2 weights, LLaDA3.0-Live (Dec 28). Alibaba Qwen-Audio-4 (reported Dec 30; no official announcement page confirming the full family release and date was found; an Alibaba Cloud doc mentions only a preview model). Higgsfield adds Meta Muse Video 2 (Dec 28, distribution of an existing model). ByteDance SeedWorld (invite-only). Speridlabs Mundus Dev (small third-party 3D world model with a restrictive custom license). Kimi Life Science Plugin (early release, scientific niche). Bleed browser design tool, Telegram TinyASR, Marlin-4B (small or niche launches). Nitro v3 (Dec 24–25, out of window). CodeRabbit Individual Developer credits (pricing change for an unlisted tool). Base44 Dec 28–29 updates, Netlify Agent Runners steering and Qwen Code 0.35.0 (incremental). Vercel AI SDK, FastAPI, Astro, LangChain and n8n patches; LiteLLM v1.117.0-rc.1, Hermes Agent canary and Codex/Next.js pre-releases. Grok 4.8 (still limited to internal and trusted-partner beta testing per reports; no official public launch).
+
+### Shutdown / rename watch
+- No new shutdowns, renames or pricing changes among listed tools. Upcoming tomorrow, Dec 31: Lovable first mobile-app prompt free up to 20 credits ([Lovable](https://lovable.dev/blog/native-mobile-apps-in-lovable)); Copilot automatic Adaptive code review 30% off ends 23:59 PT ([GitHub](https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/)); Fish Audio Transcribe 1 retires, with later requests served as transcribe-2-pro ([Fish Audio](https://docs.fish.audio/developer-guide/models-pricing/migrate-from-transcribe-1.md)); raven-1 free period on Vercel AI Gateway ends ([Vercel](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free)). Later: ChatGPT Legacy Read Aloud voices retire Jan 5, 2027; Gemini 4 cache-write pricing Jan 12, 2027; Cline credits/ClinePass end Jan 15, 2027.

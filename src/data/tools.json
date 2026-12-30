@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,24 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-30",
+      "tag": "Image",
+      "title": "Alibaba releases Qwen-Image-3.5 on Model Studio, a unified image generation and editing model for text-to-image and image-to-image workflows; it accepts up to 10 reference images, maintains consistency across more than 100 editing rounds, outputs native transparent RGBA images and renders text in dozens of languages. International API output pricing is $0.012 per 1K image and $0.024 per 2K image, plus $0.008 per input image",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "Open model",
+      "title": "OpenBMB and ModelBest release Apache-2.0 weights and deployment guides for MiniCPM-o 5.5, following the December 23 API launch; the 35B-A3B MoE full-duplex omnimodal model processes live video and audio while speaking, reasoning and calling tools, and can delegate tasks to background agents such as Codex and Claude Code through CPM-o Desktop",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "Video",
+      "title": "Sand.ai launches MAGI-2.5, a video generation and editing model available exclusively on Higgsfield, creating 4-to-30-second 1080p clips with optional audio from up to 70 image, video and audio references; it also supports text-prompted edits and extending clips before or after existing footage",
+      "url": "https://higgsfield.ai/blog/magi-2-5-on-higgsfield"
+    },
     {
       "date": "2026-12-28",
       "tag": "Coding agent",
