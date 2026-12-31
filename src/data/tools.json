@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,24 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-30",
+      "tag": "Voice",
+      "title": "Alibaba releases the Qwen-Audio-4 series on Model Studio: Qwen-Audio-4-Live is a full-duplex real-time voice model that delegates complex tasks to a background reasoning model while users continue the conversation; Qwen-Audio-4-ASR transcribes speech with speaker labels and timestamps; Qwen-Audio-4-TTS supports voice cloning and independent control of voice identity and speaking style",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "Open model",
+      "title": "China Telecom releases Apache-2.0 weights for Xing4.1-Flash, a 285B-total / 17B-active sparse MoE model for agentic coding and long-horizon agent tasks with native 1M-token context; the weights run on Transformers, SGLang and vLLM, and China Telecom reports compatibility with coding agents including Codex, OpenCode and Claude Code",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    },
+    {
+      "date": "2026-12-30",
+      "tag": "Open model",
+      "title": "Ant Group (inclusionAI) releases LLaDA3.0-Air-Preview, an MIT-licensed vision-language model built on the 124B-A5.5B Ling-3.2-Air MoE, for reasoning, coding, vision and tool use; its Self-Spec decoding drafts tokens in parallel with block diffusion and verifies them in a single autoregressive pass without a separate draft model",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+    },
     {
       "date": "2026-12-30",
       "tag": "Image",
