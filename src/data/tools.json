@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "lastVerified": "2026-10-29",
   "categories": [
     {
@@ -748,6 +748,18 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-31",
+      "tag": "Open model",
+      "title": "River AI releases weights for River-1 Base, a 2.66T-parameter MoE pretrained from scratch (52.8B active per token) with native 1M-token context; it is a base model for text and code completion, not an instruction-tuned chat model, and its custom River Open Model License requires distributed derivative models to include “River” in their name",
+      "url": "https://huggingface.co/riverai-org/River-1-Base"
+    },
+    {
+      "date": "2026-12-31",
+      "tag": "Open model",
+      "title": "Agnes AI releases open weights for Agnes 3.1 Pro and Agnes 3.1 Flash, multimodal MoE models for agentic coding and reasoning with about 1M-token context, image and video input, selectable reasoning effort and native tool calling; Pro's language model is about 147B (8.3B active) under the Qwen Community License 1.0, and Flash's is about 42B (4.4B active) under Apache 2.0",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+    },
     {
       "date": "2026-12-30",
       "tag": "Voice",
